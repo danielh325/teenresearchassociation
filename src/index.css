@@ -2,48 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=SF+Pro+Display:wght@400;500;600;700&display=swap');
 
 @layer base {
   :root {
-    --background: 220 20% 6%;
-    --foreground: 0 0% 98%;
+    --background: 0 0% 100%;
+    --foreground: 220 20% 10%;
 
-    --card: 220 18% 10%;
-    --card-foreground: 0 0% 98%;
+    --card: 210 20% 98%;
+    --card-foreground: 220 20% 10%;
 
-    --popover: 220 18% 10%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
 
-    --primary: 207 68% 56%;
-    --primary-foreground: 220 20% 6%;
+    --primary: 207 68% 52%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 18% 14%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 220 20% 10%;
 
-    --muted: 220 16% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 210 15% 94%;
+    --muted-foreground: 220 10% 46%;
 
-    --accent: 207 68% 56%;
-    --accent-foreground: 220 20% 6%;
+    --accent: 207 68% 52%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 16% 20%;
-    --input: 220 16% 20%;
-    --ring: 207 68% 56%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 207 68% 52%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 220 20% 6%;
-    --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 207 68% 56%;
-    --sidebar-primary-foreground: 220 20% 6%;
-    --sidebar-accent: 220 18% 14%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 220 16% 20%;
-    --sidebar-ring: 207 68% 56%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 20% 10%;
+    --sidebar-primary: 207 68% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 96%;
+    --sidebar-accent-foreground: 220 20% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 207 68% 52%;
   }
 
   .dark {
@@ -93,17 +93,19 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }
 
 @layer components {
   .nav-link {
-    @apply text-foreground/80 hover:text-foreground transition-colors duration-200 text-sm font-medium;
+    @apply text-foreground/70 hover:text-foreground transition-colors duration-200 text-sm font-medium;
   }
 
   .section-label {
@@ -143,11 +145,20 @@
   }
 
   .marquee-item {
-    @apply inline-flex items-center gap-2 px-6 text-foreground/60 text-lg font-medium;
+    @apply inline-flex items-center gap-2 px-6 text-foreground/40 text-lg font-medium;
   }
 
   .hero-nav-btn {
     @apply w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground hover:bg-primary/90 transition-colors cursor-pointer;
+  }
+
+  /* Apple-style glass card */
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-xl border border-white/50 shadow-lg shadow-black/[0.03];
+  }
+
+  .glass-nav {
+    @apply bg-white/70 backdrop-blur-2xl border-b border-black/[0.06] shadow-sm;
   }
 }
 
@@ -170,7 +181,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(207 68% 56%) 0%, hsl(207 68% 70%) 100%);
+    background: linear-gradient(135deg, hsl(207 68% 52%) 0%, hsl(207 68% 68%) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

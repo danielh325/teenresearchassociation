@@ -17,7 +17,6 @@ const ProgramsSection = () => {
   return (
     <section id="programs" className="py-24 bg-background">
       <div className="container mx-auto px-6">
-        {/* Section Header */}
         <div className="text-center mb-16">
           <p className="section-label">OUR PROGRAMS</p>
           <h2 className="section-title">Programs We Offer</h2>
@@ -26,13 +25,12 @@ const ProgramsSection = () => {
           </p>
         </div>
 
-        {/* Program Cards */}
         <div className="grid md:grid-cols-3 gap-6">
           {programs.map((program, index) => (
             <a
               key={index}
               href="#"
-              className="program-card aspect-[3/4] relative group"
+              className="program-card aspect-[3/4] relative group rounded-3xl shadow-lg shadow-black/[0.04] overflow-hidden"
             >
               <img
                 src={program.image}
@@ -41,7 +39,7 @@ const ProgramsSection = () => {
               />
               <div className="program-card-overlay" />
               <div className="absolute bottom-0 left-0 right-0 p-6">
-                <h3 className="text-xl font-bold text-foreground">{program.title}</h3>
+                <h3 className="text-xl font-bold text-white">{program.title}</h3>
               </div>
             </a>
           ))}
