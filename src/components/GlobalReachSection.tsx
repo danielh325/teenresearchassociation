@@ -108,20 +108,25 @@ const GlobalReachSection = () => {
           </div>
 
           {/* Cloud cluster - right side */}
-          <div className="grid grid-cols-3 gap-3 md:gap-4 place-items-center">
-            {competitions.map((comp) => (
-              <div
-                key={comp.name}
-                className="hover:scale-110 transition-transform duration-300 cursor-pointer p-2 md:p-3"
-                title={comp.name}
-              >
-                <img
-                  src={comp.logo}
-                  alt={comp.name}
-                  className={`${comp.size} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
-                />
-              </div>
-            ))}
+          <div className="relative w-48 h-48 md:w-60 md:h-60 flex-shrink-0">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron ISEF">
+              <img src={isefLogo} alt="Regeneron ISEF" className="w-18 md:w-22 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute top-8 -left-2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="EUCYS">
+              <img src={eucysLogo} alt="EUCYS" className="w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute top-6 -right-2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron STS">
+              <img src={stsLogo} alt="Regeneron STS" className="w-14 md:w-18 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute bottom-4 left-0 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Google Science Fair">
+              <img src={googleSfLogo} alt="Google Science Fair" className="w-12 md:w-16 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="MIT THINK">
+              <img src={mitThinkLogo} alt="MIT THINK" className="w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute bottom-6 -right-1 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Science Olympiad">
+              <img src={scienceOlympiadLogo} alt="Science Olympiad" className="w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
           </div>
         </div>
       </div>
