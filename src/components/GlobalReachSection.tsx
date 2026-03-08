@@ -28,12 +28,12 @@ const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
 
 const competitions = [
-  { name: "Regeneron ISEF", logo: isefLogo, size: "w-24 md:w-32", top: "0", left: "50%", translate: "-translate-x-1/2" },
-  { name: "EUCYS", logo: eucysLogo, size: "w-16 md:w-20", top: "5%", left: "12%", translate: "" },
-  { name: "Regeneron STS", logo: stsLogo, size: "w-20 md:w-28", top: "8%", left: "78%", translate: "" },
-  { name: "Google Science Fair", logo: googleSfLogo, size: "w-20 md:w-24", top: "55%", left: "8%", translate: "" },
-  { name: "Science Olympiad", logo: scienceOlympiadLogo, size: "w-16 md:w-20", top: "60%", left: "75%", translate: "" },
-  { name: "MIT THINK", logo: mitThinkLogo, size: "w-16 md:w-20", top: "45%", left: "48%", translate: "-translate-x-1/2" },
+  { name: "Regeneron ISEF", logo: isefLogo, size: "w-20 md:w-28" },
+  { name: "EUCYS", logo: eucysLogo, size: "w-14 md:w-18" },
+  { name: "Regeneron STS", logo: stsLogo, size: "w-18 md:w-24" },
+  { name: "Google Science Fair", logo: googleSfLogo, size: "w-16 md:w-20" },
+  { name: "Science Olympiad", logo: scienceOlympiadLogo, size: "w-14 md:w-18" },
+  { name: "MIT THINK", logo: mitThinkLogo, size: "w-14 md:w-18" },
 ];
 
 const GlobalReachSection = () => {
