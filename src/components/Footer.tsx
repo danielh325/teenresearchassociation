@@ -3,47 +3,87 @@ import logoNav from "@/assets/logo-nav.png";
 
 const Footer = () => {
   return (
-    <footer className="bg-background py-16 border-t border-border">
+    <footer className="bg-[hsl(230,25%,8%)] pt-16 pb-8">
       <div className="container mx-auto px-6">
-        <div className="grid md:grid-cols-3 gap-12">
+        {/* Divider */}
+        <div className="h-px bg-white/[0.08] mb-14" />
+
+        <div className="grid md:grid-cols-3 gap-12 mb-14">
+          {/* Brand */}
           <div>
-            <div className="mb-4">
-              <img src={logoNav} alt="Teen Research Association" className="h-12" />
+            <div className="mb-5">
+              <img src={logoNav} alt="Teen Research Association" className="h-12 brightness-0 invert opacity-70" />
             </div>
-            <p className="text-muted-foreground text-sm">
+            <p className="text-white/40 text-sm leading-relaxed max-w-xs">
               Teen Research Association is a 501(c)(3) tax-exempt nonprofit organization.
             </p>
           </div>
 
+          {/* Pages */}
           <div>
-            <h4 className="text-foreground font-semibold mb-4">Pages</h4>
+            <h4 className="text-white font-semibold mb-5">Pages</h4>
             <ul className="space-y-3">
-              <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Research Opportunities</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Teen Research Conference 2024</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Scholarships</a></li>
+              <li>
+                <a href="#" className="text-white/40 hover:text-white/70 transition-colors text-sm">
+                  Research Opportunities
+                </a>
+              </li>
+              <li>
+                <a href="#" className="text-white/40 hover:text-white/70 transition-colors text-sm">
+                  Teen Research Conference 2024
+                </a>
+              </li>
+              <li>
+                <a href="#" className="text-white/40 hover:text-white/70 transition-colors text-sm">
+                  Scholarships
+                </a>
+              </li>
             </ul>
           </div>
 
+          {/* Contact */}
           <div>
-            <h4 className="text-foreground font-semibold mb-4">Contact Us</h4>
-            <div className="flex gap-4 mb-4">
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors">
-                <Linkedin className="w-5 h-5" />
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors">
-                <Instagram className="w-5 h-5" />
-              </a>
-            </div>
-            <a href="mailto:team@teenresearchassociation.org" className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2">
-              <Mail className="w-4 h-4" />
-              team@teenresearchassociation.org
-            </a>
+            <h4 className="text-white font-semibold mb-5">Contact Us</h4>
+            <ul className="space-y-3.5">
+              <li>
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm"
+                >
+                  <Linkedin className="w-4 h-4 flex-shrink-0" />
+                  Teen Research Association
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com/teenresearchassociation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm"
+                >
+                  <Instagram className="w-4 h-4 flex-shrink-0" />
+                  @teenresearchassociation
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:team@teenresearchassociation.org"
+                  className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm"
+                >
+                  <Mail className="w-4 h-4 flex-shrink-0" />
+                  team@teenresearchassociation.org
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-border text-center">
-          <p className="text-muted-foreground text-sm">
-            © {new Date().getFullYear()} Teen Research Association. All rights reserved.
+        {/* Copyright */}
+        <div className="pt-6 border-t border-white/[0.06] text-center">
+          <p className="text-white/30 text-xs">
+            © Teen Research Association {new Date().getFullYear()}. All rights reserved
           </p>
         </div>
       </div>
