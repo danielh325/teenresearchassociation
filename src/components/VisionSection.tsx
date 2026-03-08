@@ -62,10 +62,10 @@ const VisionSection = () => {
               <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 border border-border/40 shadow-lg shadow-primary/[0.05] w-full max-w-[240px]">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-xs font-bold flex-shrink-0">
-                    HK
+                    EH
                   </div>
                   <div className="min-w-0">
-                    <p className="font-semibold text-foreground text-sm">Hanseo Kim <span className="text-muted-foreground font-normal">@hanseo</span></p>
+                    <p className="font-semibold text-foreground text-sm">Eunchan H <span className="text-muted-foreground font-normal">@eunchan</span></p>
                     <p className="text-muted-foreground text-xs mt-0.5">
                       DM me if you want to research together!
                     </p>
