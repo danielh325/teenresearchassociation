@@ -4,6 +4,7 @@ import stsLogo from "@/assets/sts-logo.png";
 import googleSfLogo from "@/assets/google-sf-logo.png";
 import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
 import mitThinkLogo from "@/assets/mit-think-logo.png";
+import societyForScienceLogo from "@/assets/society-for-science-logo.png";
 
 const countries = [
   { name: "South Korea", code: "kr" },
@@ -108,7 +109,7 @@ const GlobalReachSection = () => {
           </div>
 
           {/* Cloud cluster - right side */}
-          <div className="relative w-48 h-48 md:w-60 md:h-60 flex-shrink-0">
+          <div className="relative w-56 h-56 md:w-72 md:h-72 flex-shrink-0">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron ISEF">
               <img src={isefLogo} alt="Regeneron ISEF" className="w-18 md:w-22 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
             </div>
@@ -118,14 +119,17 @@ const GlobalReachSection = () => {
             <div className="absolute top-6 -right-2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron STS">
               <img src={stsLogo} alt="Regeneron STS" className="w-14 md:w-18 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
             </div>
-            <div className="absolute bottom-4 left-0 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Google Science Fair">
+            <div className="absolute bottom-10 left-0 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Google Science Fair">
               <img src={googleSfLogo} alt="Google Science Fair" className="w-12 md:w-16 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
             </div>
-            <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="MIT THINK">
+            <div className="absolute -bottom-1 left-1/4 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="MIT THINK">
               <img src={mitThinkLogo} alt="MIT THINK" className="w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
             </div>
-            <div className="absolute bottom-6 -right-1 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Science Olympiad">
+            <div className="absolute bottom-10 -right-1 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Science Olympiad">
               <img src={scienceOlympiadLogo} alt="Science Olympiad" className="w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="absolute -bottom-2 right-1/4 translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Society for Science">
+              <img src={societyForScienceLogo} alt="Society for Science" className="w-14 md:w-16 h-auto rounded-md object-contain opacity-80 hover:opacity-100 transition-opacity" />
             </div>
           </div>
         </div>
