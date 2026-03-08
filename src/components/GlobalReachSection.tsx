@@ -112,10 +112,10 @@ const GlobalReachSection = () => {
               <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
               <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
             </svg>
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-3">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-3">
               Global Influence
             </h3>
-            <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
+            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
               Our members have participated in multiple national and international science competitions and prestigious research programs.
             </p>
           </div>
