@@ -154,7 +154,6 @@ const ResearchOpportunities = () => {
 
         <div className="container mx-auto px-6 relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.05] backdrop-blur-sm mb-10">
-            <div className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
             <span className="text-[11px] uppercase tracking-[0.25em] text-white/50 font-medium">
               Research Mentorship
             </span>
