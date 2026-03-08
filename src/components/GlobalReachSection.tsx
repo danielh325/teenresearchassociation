@@ -103,23 +103,43 @@ const GlobalReachSection = () => {
         <div className="grid md:grid-cols-2 gap-8 items-center">
           {/* Left: Competition Logos */}
           <div className="flex flex-col items-center gap-8">
-            <img
-              src="https://sciencetalent.org/wp-content/uploads/2024/01/ISEF-Logo.png"
-              alt="Regeneron ISEF"
-              className="h-28 md:h-36 object-contain"
-            />
-            <img
-              src="https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9e5f744&appId=PPGMS"
-              alt="EU Contest for Young Scientists"
-              className="h-20 md:h-24 object-contain"
-              onError={(e) => {
-                e.currentTarget.style.display = 'none';
-                const fallback = document.createElement('div');
-                fallback.className = 'text-center';
-                fallback.innerHTML = '<p class="text-2xl font-bold text-primary">EUCYS</p><p class="text-sm text-muted-foreground">EU Contest for Young Scientists</p>';
-                e.currentTarget.parentNode?.appendChild(fallback);
-              }}
-            />
+            {/* ISEF Logo - text recreation */}
+            <div className="text-center">
+              <p className="text-xs font-semibold tracking-wider text-muted-foreground mb-1">REGENERON</p>
+              <h4 className="text-5xl md:text-6xl font-black bg-gradient-to-r from-red-500 via-yellow-500 to-orange-400 bg-clip-text text-transparent leading-none">
+                ISEF
+              </h4>
+              <div className="flex items-center gap-2 mt-2">
+                <div className="h-px flex-1 bg-muted-foreground/30" />
+                <p className="text-[10px] tracking-wider text-muted-foreground font-medium">A PROGRAM OF</p>
+                <div className="h-px flex-1 bg-muted-foreground/30" />
+              </div>
+              <p className="text-xs font-bold tracking-wider text-foreground/70 mt-1">SOCIETY FOR SCIENCE & THE PUBLIC</p>
+            </div>
+
+            {/* EUCYS Logo - text recreation with starburst */}
+            <div className="flex items-center gap-3">
+              <div className="w-14 h-14 relative flex items-center justify-center">
+                {/* Starburst shape */}
+                <div className="absolute inset-0">
+                  {[0, 30, 60, 90, 120, 150].map((deg) => (
+                    <div
+                      key={deg}
+                      className="absolute top-1/2 left-1/2 w-1.5 h-14 -translate-x-1/2 -translate-y-1/2"
+                      style={{ transform: `translate(-50%, -50%) rotate(${deg}deg)` }}
+                    >
+                      <div className="w-full h-2 bg-gradient-to-r from-red-500 via-yellow-400 to-blue-500 rounded-full" />
+                      <div className="w-full h-2 bg-gradient-to-r from-green-500 via-purple-400 to-orange-400 rounded-full mt-auto absolute bottom-0" />
+                    </div>
+                  ))}
+                </div>
+                <div className="w-6 h-6 rounded-full bg-white z-10" />
+              </div>
+              <div>
+                <p className="text-lg font-bold text-foreground leading-tight">EU Contest</p>
+                <p className="text-lg font-bold text-foreground leading-tight">for Young Scientists</p>
+              </div>
+            </div>
           </div>
 
           {/* Right: Trophy icon + text */}
