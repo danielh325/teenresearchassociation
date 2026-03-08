@@ -36,7 +36,7 @@ const PartnersSection = () => {
             <a
               key={index}
               href="#"
-              className="w-18 h-18 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
+              className="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
               title={partner.name}
             >
               <img
@@ -54,7 +54,7 @@ const PartnersSection = () => {
             <a
               key={index}
               href="#"
-              className="w-18 h-18 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
+              className="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
               title={partner.name}
             >
               <img
