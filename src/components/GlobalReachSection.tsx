@@ -1,9 +1,9 @@
 import isefLogo from "@/assets/isef-logo.png";
 import eucysLogo from "@/assets/eucys-logo.png";
-import stsLogo from "@/assets/sts-logo.png";
+import stsLogo from "@/assets/sts-logo.svg";
 import googleSfLogo from "@/assets/google-sf-logo.png";
 import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
-import mitThinkLogo from "@/assets/mit-think-logo.png";
+import mitThinkLogo from "@/assets/mit-think-logo.svg";
 
 const countries = [
   { name: "South Korea", code: "kr" },
