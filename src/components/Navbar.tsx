@@ -12,15 +12,13 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
+    <nav className="fixed top-0 left-0 right-0 z-50 glass-nav">
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          {/* Logo */}
           <a href="/" className="flex items-center">
             <img src={logo} alt="Teen Research Association" className="h-10 md:h-12" />
           </a>
 
-          {/* Navigation Links */}
           <div className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => (
               <a key={link.label} href={link.href} className="nav-link">
@@ -29,7 +27,6 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Contact Button */}
           <Button className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-6">
             Contact
             <ArrowUpRight className="w-4 h-4 ml-2" />

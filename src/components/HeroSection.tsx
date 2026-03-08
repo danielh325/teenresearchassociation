@@ -36,7 +36,7 @@ const HeroSection = () => {
               alt="Hero background"
               className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-black/60" />
+            <div className="absolute inset-0 bg-white/40 backdrop-blur-[2px]" />
           </div>
         ))}
       </div>
@@ -45,18 +45,20 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6 text-center">
         {/* Logo */}
         <div className="mb-8 flex justify-center">
-          <img src={logoVertical} alt="Teen Research Association" className="w-48 md:w-56" />
+          <div className="glass-card rounded-3xl p-8">
+            <img src={logoVertical} alt="Teen Research Association" className="w-44 md:w-52" />
+          </div>
         </div>
 
         {/* Title */}
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 max-w-4xl mx-auto leading-tight">
           The Most Elite Community of
           <br />
-          Teen Researchers
+          <span className="text-gradient">Teen Researchers</span>
         </h1>
 
         {/* Description */}
-        <p className="text-foreground/80 text-lg md:text-xl max-w-3xl mx-auto mb-10 leading-relaxed">
+        <p className="text-foreground/70 text-lg md:text-xl max-w-3xl mx-auto mb-10 leading-relaxed">
           Teen Research Association is a 501(c)(3) nonprofit organization and a strong community of passionate teen
           researchers. By forming a strong group of teen researchers, Teen Research Association hopes to strengthen
           teen researchers' voice in the scientific community and open more opportunities for future generations of
@@ -65,10 +67,10 @@ const HeroSection = () => {
 
         {/* CTA Buttons */}
         <div className="flex flex-wrap items-center justify-center gap-4">
-          <Button variant="outline" className="rounded-full px-8 py-6 text-foreground border-foreground/30 hover:bg-foreground/10">
+          <Button variant="outline" className="rounded-full px-8 py-6 text-foreground border-foreground/20 hover:bg-foreground/5 glass-card">
             Learn More
           </Button>
-          <Button className="bg-transparent hover:bg-transparent text-foreground rounded-full px-8 py-6 group">
+          <Button className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 group shadow-lg shadow-primary/20">
             Apply for Membership
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
           </Button>
@@ -77,10 +79,10 @@ const HeroSection = () => {
 
       {/* Navigation Arrows */}
       <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex gap-4 z-20">
-        <button onClick={prevSlide} className="hero-nav-btn">
+        <button onClick={prevSlide} className="hero-nav-btn shadow-lg shadow-primary/20">
           <ChevronLeft className="w-6 h-6" />
         </button>
-        <button onClick={nextSlide} className="hero-nav-btn">
+        <button onClick={nextSlide} className="hero-nav-btn shadow-lg shadow-primary/20">
           <ChevronRight className="w-6 h-6" />
         </button>
       </div>
