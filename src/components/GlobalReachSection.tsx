@@ -99,18 +99,38 @@ const GlobalReachSection = () => {
           </div>
         </div>
 
-        {/* Global Influence */}
-        <div className="bg-white/60 backdrop-blur-xl rounded-3xl p-8 md:p-12 relative overflow-hidden border border-white/50 shadow-lg shadow-black/[0.03]">
-          <div className="relative z-10">
+        {/* Global Influence - two column: logos left, text right */}
+        <div className="grid md:grid-cols-2 gap-8 items-center">
+          {/* Left: Competition Logos */}
+          <div className="flex flex-col items-center gap-6">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Regeneron_ISEF_logo.svg/1200px-Regeneron_ISEF_logo.svg.png"
+              alt="Regeneron ISEF"
+              className="h-28 md:h-36 object-contain"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/EUCYS_logo.svg/1200px-EUCYS_logo.svg.png"
+              alt="EU Contest for Young Scientists"
+              className="h-20 md:h-24 object-contain"
+            />
+          </div>
+
+          {/* Right: Trophy icon + text */}
+          <div>
+            <svg className="w-10 h-10 text-foreground/70 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
             <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
               Global Influence
             </h3>
-            <p className="text-muted-foreground max-w-xl">
+            <p className="text-muted-foreground text-base leading-relaxed">
               Our members have participated in multiple national/international science competitions including ISEF and EUCYS.
             </p>
-          </div>
-          <div className="absolute right-0 top-0 w-1/2 h-full opacity-10">
-            <div className="w-full h-full bg-gradient-to-l from-primary/40 to-transparent" />
           </div>
         </div>
       </div>
