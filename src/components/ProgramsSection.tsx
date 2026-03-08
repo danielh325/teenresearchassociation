@@ -1,15 +1,20 @@
+import { ArrowRight } from "lucide-react";
+
 const programs = [
   {
-    title: "Research Opportunities",
+    title: "Research\nOpportunities",
     image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80",
+    href: "#",
   },
   {
-    title: "Research Conference",
+    title: "Research\nConference",
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
+    href: "#",
   },
   {
-    title: "Research Scholarships",
+    title: "Research\nScholarships",
     image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80",
+    href: "#",
   },
 ];
 
@@ -25,21 +30,30 @@ const ProgramsSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-8">
           {programs.map((program, index) => (
             <a
               key={index}
-              href="#"
-              className="program-card aspect-[3/4] relative group rounded-3xl shadow-lg shadow-black/[0.04] overflow-hidden"
+              href={program.href}
+              className="group block"
             >
-              <img
-                src={program.image}
-                alt={program.title}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="program-card-overlay" />
-              <div className="absolute bottom-0 left-0 right-0 p-6">
-                <h3 className="text-xl font-bold text-white">{program.title}</h3>
+              {/* Image */}
+              <div className="aspect-[4/5] rounded-2xl overflow-hidden mb-6 shadow-lg shadow-black/[0.06]">
+                <img
+                  src={program.image}
+                  alt={program.title.replace("\n", " ")}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              {/* Title + Arrow */}
+              <div className="flex items-end justify-between">
+                <h3 className="text-2xl md:text-3xl font-bold text-foreground leading-tight whitespace-pre-line">
+                  {program.title}
+                </h3>
+                <div className="w-10 h-10 rounded-full bg-foreground flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                  <ArrowRight className="w-5 h-5 text-background" />
+                </div>
               </div>
             </a>
           ))}
