@@ -120,52 +120,52 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-[400px] md:h-[400px] flex-shrink-0">
+          <div className="relative w-72 h-72 sm:w-96 sm:h-96 md:w-[480px] md:h-[480px] flex-shrink-0">
             {influenceLogos.map((item, index) => {
               const positions = [
-                "top-0 left-1/2 -translate-x-1/2",
-                "top-2 left-2 sm:left-4",
-                "top-4 right-0 sm:right-2",
-                "top-[30%] -left-2 sm:left-0",
-                "top-[28%] right-[5%]",
-                "top-[48%] left-[15%]",
-                "top-[45%] right-[12%]",
-                "bottom-[22%] left-0",
-                "bottom-[18%] right-[5%]",
-                "bottom-[2%] left-[18%]",
-                "bottom-0 right-[15%]",
-                "top-[50%] left-1/2 -translate-x-1/2",
+                "top-[2%] left-[38%]",
+                "top-[5%] left-[8%]",
+                "top-[8%] right-[8%]",
+                "top-[28%] left-[2%]",
+                "top-[25%] right-[3%]",
+                "top-[26%] left-[32%]",
+                "top-[48%] left-[8%]",
+                "top-[46%] right-[8%]",
+                "top-[50%] left-[35%]",
+                "bottom-[12%] left-[5%]",
+                "bottom-[8%] left-[35%]",
+                "bottom-[14%] right-[8%]",
               ];
               const sizes = [
+                "w-16 h-16 sm:w-22 sm:h-22 md:w-26 md:h-26",
+                "w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24",
+                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
+                "w-14 h-14 sm:w-18 sm:h-18 md:w-22 md:h-22",
+                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
+                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
+                "w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24",
+                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
                 "w-14 h-14 sm:w-18 sm:h-18 md:w-20 md:h-20",
-                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
-                "w-12 h-12 sm:w-16 sm:h-16 md:w-18 md:h-18",
-                "w-10 h-10 sm:w-13 sm:h-13 md:w-16 md:h-16",
-                "w-13 h-13 sm:w-16 sm:h-16 md:w-20 md:h-20",
-                "w-11 h-11 sm:w-14 sm:h-14 md:w-17 md:h-17",
-                "w-12 h-12 sm:w-15 sm:h-15 md:w-18 md:h-18",
-                "w-10 h-10 sm:w-13 sm:h-13 md:w-15 md:h-15",
-                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
-                "w-12 h-12 sm:w-15 sm:h-15 md:w-18 md:h-18",
-                "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14",
-                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
+                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
+                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
+                "w-14 h-14 sm:w-18 sm:h-18 md:w-22 md:h-22",
               ];
               const rotations = [
-                "rotate-[-3deg]", "rotate-[5deg]", "rotate-[-4deg]",
-                "rotate-[2deg]", "rotate-[-6deg]", "rotate-[4deg]",
-                "rotate-[-2deg]", "rotate-[3deg]", "rotate-[-5deg]",
-                "rotate-[6deg]", "rotate-[-3deg]", "rotate-[2deg]",
+                "rotate-[-2deg]", "rotate-[3deg]", "rotate-[-3deg]",
+                "rotate-[2deg]", "rotate-[-4deg]", "rotate-[3deg]",
+                "rotate-[-1deg]", "rotate-[2deg]", "rotate-[-3deg]",
+                "rotate-[4deg]", "rotate-[-2deg]", "rotate-[1deg]",
               ];
               return (
                 <div
                   key={index}
-                  className={`absolute ${positions[index]} ${sizes[index]} ${rotations[index]} rounded-lg flex items-center justify-center hover:scale-125 hover:z-10 transition-all duration-300 cursor-pointer`}
+                  className={`absolute ${positions[index]} ${sizes[index]} ${rotations[index]} rounded-2xl bg-white/40 backdrop-blur-xl border border-white/50 shadow-[0_4px_30px_rgba(0,0,0,0.08),inset_0_1px_2px_rgba(255,255,255,0.6)] flex items-center justify-center p-1.5 sm:p-2 hover:scale-125 hover:z-10 hover:bg-white/60 hover:shadow-[0_8px_40px_rgba(0,0,0,0.12),inset_0_1px_3px_rgba(255,255,255,0.8)] transition-all duration-300 cursor-pointer`}
                   title={item.name}
                 >
                   <img
                     src={item.logo}
                     alt={item.name}
-                    className="w-full h-full object-contain drop-shadow-md"
+                    className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
