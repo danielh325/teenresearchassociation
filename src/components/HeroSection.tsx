@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.png";
+import logoVertical from "@/assets/logo-vertical.png";
 
 const heroImages = [
   "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=80",
@@ -44,10 +44,8 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6 text-center">
         {/* Logo Badge */}
         <div className="mb-8 flex justify-center">
-          <div className="w-44 h-44 md:w-52 md:h-52 rounded-full bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-sm flex flex-col items-center justify-center border border-white/20">
-            <img src={logoIcon} alt="Logo" className="w-16 h-16 md:w-20 md:h-20 mb-2" />
-            <p className="text-[10px] md:text-xs text-white/80 tracking-[0.15em] uppercase font-medium">Teen Research Association</p>
-            <p className="text-[10px] md:text-xs text-white/60 mt-0.5 tracking-wider">SINCE 2023</p>
+          <div className="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-sm flex items-center justify-center border border-white/20">
+            <img src={logoVertical} alt="Teen Research Association" className="w-36 md:w-44" />
           </div>
         </div>
 
