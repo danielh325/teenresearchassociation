@@ -106,30 +106,30 @@ const MentorCard = ({ mentor }: { mentor: Mentor }) => {
       </p>
 
       {/* Name */}
-      <h3 className="text-lg font-semibold text-foreground leading-tight mb-1 tracking-tight">
+      <h3 className="text-lg lg:text-xl font-semibold text-foreground leading-tight mb-1 tracking-tight">
         {mentor.name}
       </h3>
 
       {/* Title & Institution */}
-      <p className="text-[13px] text-muted-foreground leading-relaxed">
+      <p className="text-sm lg:text-[15px] text-muted-foreground leading-relaxed">
         {mentor.title}
       </p>
-      <p className="text-[11px] text-muted-foreground/40 mb-5">
+      <p className="text-xs lg:text-[13px] text-muted-foreground/40 mb-5">
         {mentor.institution}
       </p>
 
       {/* Bio */}
-      <p className="text-[13px] text-muted-foreground/70 leading-[1.8] mb-5">
+      <p className="text-sm lg:text-[15px] text-muted-foreground/70 leading-[1.8] mb-5">
         {mentor.bio}
       </p>
 
       {/* Expertise — inline */}
-      <p className="text-[11px] text-muted-foreground/35 leading-relaxed mb-4">
+      <p className="text-xs lg:text-[13px] text-muted-foreground/35 leading-relaxed mb-4">
         {mentor.expertise.join(" · ")}
       </p>
 
       {/* Highlight */}
-      <p className="text-[11px] font-medium text-foreground/60 italic">
+      <p className="text-xs lg:text-[13px] font-medium text-foreground/60 italic">
         "{mentor.highlight}"
       </p>
     </article>
