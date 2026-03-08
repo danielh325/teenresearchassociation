@@ -16,7 +16,7 @@ const CTASection = () => {
       <div className="py-24 container mx-auto px-6 text-center">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
           Ready to{" "}
-          <span className="italic text-primary">Start Your{"\n"}Research</span>{" "}
+          <span className="text-primary">Start Your Research</span>{" "}
           Journey?
         </h2>
         <p className="text-white/50 text-lg mb-10 max-w-xl mx-auto">
