@@ -40,20 +40,20 @@ const GlobalReachSection = () => {
           </p>
         </div>
 
-        {/* Content: text left, flags right */}
-        <div className="grid md:grid-cols-[1fr_1.5fr] gap-12 items-center mb-16">
+        {/* Content: centered together */}
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 mb-16">
           {/* Left text */}
-          <div>
-            <div className="w-10 h-10 mb-6 grid grid-cols-2 gap-1">
+          <div className="text-center md:text-left flex-shrink-0">
+            <div className="w-10 h-10 mb-4 grid grid-cols-2 gap-1 mx-auto md:mx-0">
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
             </div>
-            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
               Members from<br />16 Countries
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-muted-foreground text-base leading-relaxed max-w-xs">
               Our organization spans 16 countries, and we are still growing every day
             </p>
           </div>
