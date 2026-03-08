@@ -136,20 +136,6 @@ const GlobalReachSection = () => {
                 "bottom-[8%] left-[35%]",
                 "bottom-[14%] right-[8%]",
               ];
-              const sizes = [
-                "w-16 h-16 sm:w-22 sm:h-22 md:w-26 md:h-26",
-                "w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24",
-                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
-                "w-14 h-14 sm:w-18 sm:h-18 md:w-22 md:h-22",
-                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
-                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
-                "w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24",
-                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
-                "w-14 h-14 sm:w-18 sm:h-18 md:w-20 md:h-20",
-                "w-15 h-15 sm:w-20 sm:h-20 md:w-24 md:h-24",
-                "w-13 h-13 sm:w-18 sm:h-18 md:w-22 md:h-22",
-                "w-14 h-14 sm:w-18 sm:h-18 md:w-22 md:h-22",
-              ];
               const rotations = [
                 "rotate-[-2deg]", "rotate-[3deg]", "rotate-[-3deg]",
                 "rotate-[2deg]", "rotate-[-4deg]", "rotate-[3deg]",
@@ -159,13 +145,13 @@ const GlobalReachSection = () => {
               return (
                 <div
                   key={index}
-                  className={`absolute ${positions[index]} ${sizes[index]} ${rotations[index]} rounded-2xl bg-white/40 backdrop-blur-xl border border-white/50 shadow-[0_4px_30px_rgba(0,0,0,0.08),inset_0_1px_2px_rgba(255,255,255,0.6)] flex items-center justify-center p-1.5 sm:p-2 hover:scale-125 hover:z-10 hover:bg-white/60 hover:shadow-[0_8px_40px_rgba(0,0,0,0.12),inset_0_1px_3px_rgba(255,255,255,0.8)] transition-all duration-300 cursor-pointer`}
+                  className={`absolute ${positions[index]} ${rotations[index]} w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 flex items-center justify-center hover:scale-125 hover:z-10 transition-all duration-300 cursor-pointer`}
                   title={item.name}
                 >
                   <img
                     src={item.logo}
                     alt={item.name}
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-contain drop-shadow-md"
                     loading="lazy"
                   />
                 </div>
