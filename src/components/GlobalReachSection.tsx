@@ -1,10 +1,13 @@
-import isefLogo from "@/assets/isef-logo.png";
-import eucysLogo from "@/assets/eucys-logo.png";
-import stsLogo from "@/assets/sts-logo.png";
-import googleSfLogo from "@/assets/google-sf-logo.png";
-import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
-import mitThinkLogo from "@/assets/mit-think-logo.png";
-import societyForScienceLogo from "@/assets/society-for-science-logo.png";
+import logoJshs from "@/assets/logo-jshs.png";
+import logoSpringer from "@/assets/logo-medium1.jpg";
+import logoIeee from "@/assets/logo-gimg1.jpg";
+import logoSsp from "@/assets/logo-gimg2.jpg";
+import logoSimr from "@/assets/logo-gimg3.jpg";
+import logoMitPrimes from "@/assets/logo-embark.jpg";
+import logoDf from "@/assets/logo-df.png";
+import logoSts from "@/assets/logo-sts-new.png";
+import logoIsef from "@/assets/logo-regeneron-isef.jpg";
+import logoScienceOlympiad from "@/assets/science-olympiad-logo.png";
 
 const countries = [
   { name: "South Korea", code: "kr" },
@@ -27,6 +30,19 @@ const countries = [
 
 const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
+
+const influenceLogos = [
+  { name: "JSHS", logo: logoJshs },
+  { name: "Springer", logo: logoSpringer },
+  { name: "IEEE", logo: logoIeee },
+  { name: "Summer Science Program", logo: logoSsp },
+  { name: "Stanford SIMR", logo: logoSimr },
+  { name: "MIT PRIMES", logo: logoMitPrimes },
+  { name: "Davidson Fellows", logo: logoDf },
+  { name: "Regeneron STS", logo: logoSts },
+  { name: "Regeneron ISEF", logo: logoIsef },
+  { name: "Science Olympiad", logo: logoScienceOlympiad },
+];
 
 const GlobalReachSection = () => {
   const row1 = countries.slice(0, 5);
@@ -99,28 +115,21 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          <div className="relative w-48 h-48 sm:w-56 sm:h-56 md:w-72 md:h-72 flex-shrink-0">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron ISEF">
-              <img src={isefLogo} alt="Regeneron ISEF" className="w-14 sm:w-18 md:w-22 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute top-8 -left-2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="EUCYS">
-              <img src={eucysLogo} alt="EUCYS" className="w-10 sm:w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute top-6 -right-2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron STS">
-              <img src={stsLogo} alt="Regeneron STS" className="w-12 sm:w-14 md:w-18 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute bottom-10 left-0 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Google Science Fair">
-              <img src={googleSfLogo} alt="Google Science Fair" className="w-10 sm:w-12 md:w-16 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute -bottom-1 left-1/4 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="MIT THINK">
-              <img src={mitThinkLogo} alt="MIT THINK" className="w-10 sm:w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute bottom-10 -right-1 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Science Olympiad">
-              <img src={scienceOlympiadLogo} alt="Science Olympiad" className="w-10 sm:w-12 md:w-14 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
-            <div className="absolute -bottom-2 right-1/4 translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Society for Science">
-              <img src={societyForScienceLogo} alt="Society for Science" className="w-12 sm:w-14 md:w-16 h-auto rounded-md object-contain opacity-80 hover:opacity-100 transition-opacity" loading="lazy" />
-            </div>
+          <div className="flex flex-wrap justify-center gap-3 sm:gap-4 max-w-sm md:max-w-md">
+            {influenceLogos.map((item, index) => (
+              <div
+                key={index}
+                className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-xl bg-white/90 shadow-md shadow-black/[0.06] border border-white/60 flex items-center justify-center overflow-hidden hover:scale-110 transition-transform duration-300 cursor-pointer backdrop-blur-sm"
+                title={item.name}
+              >
+                <img
+                  src={item.logo}
+                  alt={item.name}
+                  className="w-[85%] h-[85%] object-contain"
+                  loading="lazy"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </div>
