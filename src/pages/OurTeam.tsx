@@ -338,8 +338,8 @@ const OurTeam = () => {
 
           <div className="hidden md:grid grid-cols-3 gap-5 items-start max-w-6xl mx-auto">
             <div className="flex flex-col gap-5">
-              {cd1.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {cd1.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-16">
@@ -348,8 +348,8 @@ const OurTeam = () => {
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-8">
-              {cd3.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {cd3.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
           </div>
