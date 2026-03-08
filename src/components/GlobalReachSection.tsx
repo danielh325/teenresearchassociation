@@ -116,7 +116,7 @@ const GlobalReachSection = () => {
               <img
                 src={comp.logo}
                 alt={comp.name}
-                className={`${comp.width} h-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0`}
+                className={`${comp.width} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
               />
             </div>
           ))}
