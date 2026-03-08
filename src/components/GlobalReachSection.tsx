@@ -105,18 +105,19 @@ const GlobalReachSection = () => {
           </p>
         </div>
 
-        {/* Borderless logo cluster */}
-        <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8 md:gap-x-14 md:gap-y-10 max-w-3xl mx-auto">
+        {/* Cloud logo cluster */}
+        <div className="relative w-full max-w-2xl mx-auto" style={{ height: "280px" }}>
           {competitions.map((comp) => (
             <div
               key={comp.name}
-              className="flex items-center justify-center hover:scale-110 transition-transform duration-300 cursor-pointer"
+              className={`absolute hover:scale-110 transition-transform duration-300 cursor-pointer ${comp.translate}`}
+              style={{ top: comp.top, left: comp.left }}
               title={comp.name}
             >
               <img
                 src={comp.logo}
                 alt={comp.name}
-                className={`${comp.width} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
+                className={`${comp.size} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
               />
             </div>
           ))}
