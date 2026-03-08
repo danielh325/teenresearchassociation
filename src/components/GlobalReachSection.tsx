@@ -81,9 +81,9 @@ const GlobalReachSection = () => {
         </div>
 
         {/* Global Influence */}
-        <div className="flex flex-col items-center gap-8 md:flex-row md:justify-center md:gap-14">
-          <div className="text-center md:text-left flex-shrink-0 max-w-xs">
-            <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto md:mx-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <div className="flex flex-col items-center gap-8 md:flex-row-reverse md:justify-center md:gap-14">
+          <div className="text-center md:text-right flex-shrink-0 max-w-xs">
+            <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto md:ml-auto md:mr-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
               <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
               <path d="M4 22h16" />
