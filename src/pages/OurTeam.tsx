@@ -206,10 +206,10 @@ const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boo
       </div>
 
       {/* Name & Role */}
-      <h3 className="text-lg font-semibold text-foreground leading-tight tracking-tight group-hover:text-primary transition-colors duration-300">
+      <h3 className="text-base lg:text-xl font-semibold text-foreground leading-tight tracking-tight group-hover:text-primary transition-colors duration-300">
         {member.name}
       </h3>
-      <p className={`text-[13px] mt-1 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
+      <p className={`text-sm lg:text-[14px] mt-1 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
         {member.role}
       </p>
 
@@ -219,7 +219,7 @@ const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boo
       {/* Bullets */}
       <ul className="space-y-2.5 mb-5">
         {member.bullets.map((bullet, i) => (
-          <li key={i} className="text-[12.5px] text-muted-foreground/70 leading-relaxed flex gap-2.5">
+          <li key={i} className="text-[13px] lg:text-sm text-muted-foreground/70 leading-relaxed flex gap-2.5">
             <span className="text-primary/50 mt-[3px] flex-shrink-0 text-[8px]">●</span>
             <span>{bullet}</span>
           </li>
