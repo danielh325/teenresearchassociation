@@ -120,21 +120,57 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-3 sm:gap-4 max-w-sm md:max-w-md">
-            {influenceLogos.map((item, index) => (
-              <div
-                key={index}
-                className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-xl bg-white/90 shadow-md shadow-black/[0.06] border border-white/60 flex items-center justify-center overflow-hidden hover:scale-110 transition-transform duration-300 cursor-pointer backdrop-blur-sm"
-                title={item.name}
-              >
-                <img
-                  src={item.logo}
-                  alt={item.name}
-                  className="w-[85%] h-[85%] object-contain"
-                  loading="lazy"
-                />
-              </div>
-            ))}
+          <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-[400px] md:h-[400px] flex-shrink-0">
+            {influenceLogos.map((item, index) => {
+              const positions = [
+                "top-0 left-1/2 -translate-x-1/2",
+                "top-2 left-2 sm:left-4",
+                "top-4 right-0 sm:right-2",
+                "top-[30%] -left-2 sm:left-0",
+                "top-[28%] right-[5%]",
+                "top-[48%] left-[15%]",
+                "top-[45%] right-[12%]",
+                "bottom-[22%] left-0",
+                "bottom-[18%] right-[5%]",
+                "bottom-[2%] left-[18%]",
+                "bottom-0 right-[15%]",
+                "top-[50%] left-1/2 -translate-x-1/2",
+              ];
+              const sizes = [
+                "w-14 h-14 sm:w-18 sm:h-18 md:w-20 md:h-20",
+                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
+                "w-12 h-12 sm:w-16 sm:h-16 md:w-18 md:h-18",
+                "w-10 h-10 sm:w-13 sm:h-13 md:w-16 md:h-16",
+                "w-13 h-13 sm:w-16 sm:h-16 md:w-20 md:h-20",
+                "w-11 h-11 sm:w-14 sm:h-14 md:w-17 md:h-17",
+                "w-12 h-12 sm:w-15 sm:h-15 md:w-18 md:h-18",
+                "w-10 h-10 sm:w-13 sm:h-13 md:w-15 md:h-15",
+                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
+                "w-12 h-12 sm:w-15 sm:h-15 md:w-18 md:h-18",
+                "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14",
+                "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16",
+              ];
+              const rotations = [
+                "rotate-[-3deg]", "rotate-[5deg]", "rotate-[-4deg]",
+                "rotate-[2deg]", "rotate-[-6deg]", "rotate-[4deg]",
+                "rotate-[-2deg]", "rotate-[3deg]", "rotate-[-5deg]",
+                "rotate-[6deg]", "rotate-[-3deg]", "rotate-[2deg]",
+              ];
+              return (
+                <div
+                  key={index}
+                  className={`absolute ${positions[index]} ${sizes[index]} ${rotations[index]} rounded-lg flex items-center justify-center hover:scale-125 hover:z-10 transition-all duration-300 cursor-pointer`}
+                  title={item.name}
+                >
+                  <img
+                    src={item.logo}
+                    alt={item.name}
+                    className="w-full h-full object-contain drop-shadow-md"
+                    loading="lazy"
+                  />
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>
