@@ -61,7 +61,7 @@ const Conference = () => {
       </section>
 
       {/* Bento Grid - Light Mode */}
-      <section className="py-20 bg-background">
+      <section className="py-20 glass-section-strong relative">
         <div className="container mx-auto px-6">
           <div className="mb-14">
             <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium mb-4">
