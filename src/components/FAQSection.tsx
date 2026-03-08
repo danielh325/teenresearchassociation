@@ -32,7 +32,6 @@ const FAQSection = () => {
   return (
     <section className="py-24 bg-background">
       <div className="container mx-auto px-6 max-w-3xl">
-        {/* Section Header */}
         <div className="text-center mb-16">
           <p className="section-label">FAQ</p>
           <h2 className="section-title">
@@ -40,13 +39,12 @@ const FAQSection = () => {
           </h2>
         </div>
 
-        {/* FAQ Accordion */}
         <Accordion type="single" collapsible className="space-y-4">
           {faqs.map((faq, index) => (
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              className="bg-card border border-border rounded-2xl px-6"
+              className="bg-white/60 backdrop-blur-xl border border-black/[0.04] shadow-sm rounded-2xl px-6"
             >
               <AccordionTrigger className="text-left text-foreground font-semibold py-6 hover:no-underline">
                 {faq.question}

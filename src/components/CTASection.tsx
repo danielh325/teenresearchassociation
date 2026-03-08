@@ -12,7 +12,7 @@ const marqueeItems = [
 
 const CTASection = () => {
   return (
-    <section className="py-24 bg-card overflow-hidden">
+    <section className="py-24 bg-secondary/50 overflow-hidden">
       <div className="container mx-auto px-6 text-center mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
           Ready to Start Your Research Journey?
@@ -20,7 +20,7 @@ const CTASection = () => {
         <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
           Join Teen Research Association and start your high school researching journey today.
         </p>
-        <Button className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-8 py-6 text-lg">
+        <Button className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-8 h-12 text-lg font-medium">
           Join Us Now
           <ArrowRight className="w-5 h-5 ml-2" />
         </Button>
