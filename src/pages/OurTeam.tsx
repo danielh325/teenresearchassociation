@@ -195,7 +195,7 @@ const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boo
       )}
 
       {/* Photo */}
-      <div className="w-16 h-16 rounded-2xl overflow-hidden mb-5 ring-2 ring-border/40 group-hover:ring-primary/30 transition-all duration-300">
+      <div className="w-20 h-20 rounded-2xl overflow-hidden mb-5 ring-2 ring-border/40 group-hover:ring-primary/30 transition-all duration-300">
         <img
           src={member.image}
           alt={member.name}
