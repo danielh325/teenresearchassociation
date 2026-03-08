@@ -1,3 +1,6 @@
+import isefLogo from "@/assets/isef-logo.png";
+import eucysLogo from "@/assets/eucys-logo.png";
+
 const countries = [
   // Row 1: 5 flags
   { name: "South Korea", code: "kr" },
