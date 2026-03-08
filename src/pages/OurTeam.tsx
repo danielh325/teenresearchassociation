@@ -246,18 +246,6 @@ const OurTeam = () => {
             <ArrowRight className="w-3.5 h-3.5" />
           </a>
 
-          <div className="flex gap-16 mt-20">
-            {[
-              ["12", "Members"],
-              ["8+", "Countries"],
-              ["4", "Officers"],
-            ].map(([value, label]) => (
-              <div key={label}>
-                <div className="text-2xl font-semibold text-white tracking-tight">{value}</div>
-                <div className="text-[10px] uppercase tracking-[0.2em] text-white/25 mt-1">{label}</div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
