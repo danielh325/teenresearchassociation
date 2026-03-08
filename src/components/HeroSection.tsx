@@ -44,7 +44,7 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6 text-center">
         {/* Logo Badge */}
         <div className="mb-8 flex justify-center">
-          <img src={logoVertical} alt="Teen Research Association" className="w-40 md:w-48" />
+          <img src={logoVertical} alt="Teen Research Association" className="w-56 md:w-64" />
         </div>
 
         {/* Title */}
@@ -63,11 +63,11 @@ const HeroSection = () => {
         </p>
 
         {/* CTA Buttons — simple text style like the original */}
-        <div className="flex flex-wrap items-center justify-center gap-8">
-          <a href="#programs" className="text-white font-medium text-base hover:text-white/80 transition-colors underline underline-offset-4 decoration-white/40">
+        <div className="flex flex-wrap items-center justify-center gap-6">
+          <a href="#programs" className="px-8 py-3 rounded-full border border-white/40 text-white font-medium text-base hover:bg-white/10 transition-colors">
             Learn More
           </a>
-          <a href="#apply" className="text-white font-medium text-base hover:text-white/80 transition-colors flex items-center gap-2">
+          <a href="#apply" className="px-8 py-3 rounded-full bg-white/10 backdrop-blur-sm text-white font-medium text-base hover:bg-white/20 transition-colors flex items-center gap-2">
             Apply for Membership
             <ArrowRight className="w-4 h-4" />
           </a>
