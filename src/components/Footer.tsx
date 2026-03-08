@@ -10,7 +10,6 @@ const Footer = () => {
             <div className="mb-4">
               <img src={logoNav} alt="Teen Research Association" className="h-12" />
             </div>
-            </div>
             <p className="text-muted-foreground text-sm">
               Teen Research Association is a 501(c)(3) tax-exempt nonprofit organization.
             </p>
