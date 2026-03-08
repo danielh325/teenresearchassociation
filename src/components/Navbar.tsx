@@ -4,7 +4,7 @@ import logoNav from "@/assets/logo-nav.png";
 
 const Navbar = () => {
   const navLinks = [
-    { label: "Research Opportunities", href: "#programs" },
+    { label: "Research Opportunities", href: "/research-opportunities" },
     { label: "Teen Research Conference", href: "#programs" },
     { label: "Scholarships", href: "#programs" },
     { label: "Our Team", href: "#team" },
