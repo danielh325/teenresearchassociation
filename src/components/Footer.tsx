@@ -1,4 +1,5 @@
 import { Linkedin, Instagram, Mail } from "lucide-react";
+import logo from "@/assets/logo-horizontal.png";
 
 const Footer = () => {
   return (
@@ -7,13 +8,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-12">
           {/* Logo & Description */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                <span className="text-primary font-bold text-lg">TR</span>
-              </div>
-              <span className="text-foreground font-semibold">
-                TEEN RESEARCH ASSOCIATION
-              </span>
+            <div className="mb-4">
+              <img src={logo} alt="Teen Research Association" className="h-12" />
             </div>
             <p className="text-muted-foreground text-sm">
               Teen Research Association is a 501(c)(3) tax-exempt nonprofit organization.
