@@ -1,3 +1,10 @@
+import isefLogo from "@/assets/isef-logo.png";
+import eucysLogo from "@/assets/eucys-logo.png";
+import stsLogo from "@/assets/sts-logo.png";
+import googleSfLogo from "@/assets/google-sf-logo.png";
+import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
+import mitThinkLogo from "@/assets/mit-think-logo.png";
+
 const countries = [
   { name: "South Korea", code: "kr" },
   { name: "United States", code: "us" },
@@ -21,12 +28,12 @@ const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
 
 const competitions = [
-  { name: "Regeneron ISEF", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/6/6c/International_Science_and_Engineering_Fair_Logo.svg/1200px-International_Science_and_Engineering_Fair_Logo.svg.png", width: "w-28 md:w-36" },
-  { name: "EUCYS", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/EUCYS_logo.svg/1200px-EUCYS_logo.svg.png", width: "w-20 md:w-24" },
-  { name: "Regeneron STS", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Regeneron_logo.svg/2560px-Regeneron_logo.svg.png", width: "w-28 md:w-36" },
-  { name: "Google Science Fair", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png", width: "w-24 md:w-28" },
-  { name: "Science Olympiad", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/d/de/Science_Olympiad_Logo.svg/1200px-Science_Olympiad_Logo.svg.png", width: "w-20 md:w-24" },
-  { name: "MIT", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/MIT_logo.svg/2560px-MIT_logo.svg.png", width: "w-20 md:w-24" },
+  { name: "Regeneron ISEF", logo: isefLogo, width: "w-28 md:w-36" },
+  { name: "EUCYS", logo: eucysLogo, width: "w-20 md:w-24" },
+  { name: "Regeneron STS", logo: stsLogo, width: "w-24 md:w-32" },
+  { name: "Google Science Fair", logo: googleSfLogo, width: "w-24 md:w-28" },
+  { name: "Science Olympiad", logo: scienceOlympiadLogo, width: "w-20 md:w-24" },
+  { name: "MIT THINK", logo: mitThinkLogo, width: "w-20 md:w-24" },
 ];
 
 const GlobalReachSection = () => {
