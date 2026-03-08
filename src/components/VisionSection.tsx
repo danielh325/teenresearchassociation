@@ -1,6 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Button } from "./ui/button";
-
 const VisionSection = () => {
   return (
     <section className="py-24 bg-background">
@@ -13,60 +10,76 @@ const VisionSection = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
-          <div className="bg-white/60 backdrop-blur-xl rounded-3xl p-8 border border-black/[0.04] shadow-lg shadow-black/[0.03]">
-            <h3 className="text-xl font-bold text-foreground mb-4">
-              Gain More Research Experience
-            </h3>
-            <p className="text-muted-foreground mb-8">
-              Research is one of the most popular extracurricular activities among the top applicants.
-            </p>
-            <div className="stat-number">0h+</div>
-            <p className="text-muted-foreground mt-2">Research Experience</p>
-          </div>
-
-          <div className="bg-white/60 backdrop-blur-xl rounded-3xl p-8 border border-black/[0.04] shadow-lg shadow-black/[0.03]">
-            <h3 className="text-xl font-bold text-foreground mb-4">
-              Tailored Programs for Student Researchers
-            </h3>
-            <p className="text-muted-foreground mb-6">
-              Our programs are made to specifically provide tailored strategies for student researchers.
-            </p>
-            
-            <div className="bg-primary/5 rounded-2xl p-6 border border-primary/10">
-              <p className="text-primary text-sm font-medium mb-2">Deadline Approaching!</p>
-              <a href="#" className="group">
-                <p className="text-foreground font-semibold group-hover:text-primary transition-colors">
-                  Submissions Open!
-                </p>
-                <p className="text-muted-foreground text-sm">
-                  Project submissions for Teen Research Conference are open!
-                </p>
-              </a>
+        <div className="grid lg:grid-cols-3 gap-6">
+          {/* Card 1 - Research Experience */}
+          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8">
+              <div className="relative">
+                <div className="absolute inset-0 bg-primary/10 rounded-2xl blur-2xl scale-110" />
+                <div className="relative bg-card/90 backdrop-blur-sm rounded-2xl px-8 py-5 border border-border/40 shadow-lg shadow-primary/[0.05]">
+                  <p className="text-4xl font-bold text-primary leading-none">0h+</p>
+                  <p className="text-muted-foreground text-xs mt-1 font-medium">Research Experience</p>
+                </div>
+                <div className="absolute -bottom-3 left-4 right-4 h-8 bg-primary/[0.04] rounded-2xl -z-10" />
+              </div>
+            </div>
+            <div className="p-7">
+              <h3 className="text-lg font-bold text-foreground mb-2">
+                Gain More Research Experience
+              </h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Research is one of the most popular extracurricular activities among the top applicants.
+              </p>
             </div>
           </div>
 
-          <div className="bg-white/60 backdrop-blur-xl rounded-3xl p-8 border border-black/[0.04] shadow-lg shadow-black/[0.03]">
-            <h3 className="text-xl font-bold text-foreground mb-4">
-              Increase Your Network
-            </h3>
-            <p className="text-muted-foreground mb-6">
-              Learn from each other, join other organizations, start new organizations, or create your own research team!
-            </p>
-            
-            <div className="bg-secondary rounded-2xl p-4">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">
-                  HK
+          {/* Card 2 - Tailored Programs */}
+          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8">
+              <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 border border-border/40 shadow-lg shadow-primary/[0.05] max-w-[220px] w-full">
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                  <p className="text-primary text-xs font-semibold">Submissions Open!</p>
                 </div>
-                <div className="flex-1">
-                  <p className="font-semibold text-foreground">Hanseo Kim</p>
-                  <p className="text-muted-foreground text-sm">@hanseo</p>
-                  <p className="text-foreground/70 text-sm mt-2">
-                    DM me if you want to research together!
-                  </p>
+                <p className="text-foreground text-sm font-medium leading-snug">
+                  Project submissions for Teen Research Conference are open!
+                </p>
+              </div>
+            </div>
+            <div className="p-7">
+              <h3 className="text-lg font-bold text-foreground mb-2">
+                Tailored Programs for Student Researchers
+              </h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Our programs are made to specifically provide tailored strategies for student researchers.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 3 - Network */}
+          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-end justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8 pb-6">
+              <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 border border-border/40 shadow-lg shadow-primary/[0.05] w-full max-w-[240px]">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-xs font-bold flex-shrink-0">
+                    HK
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-semibold text-foreground text-sm">Hanseo Kim <span className="text-muted-foreground font-normal">@hanseo</span></p>
+                    <p className="text-muted-foreground text-xs mt-0.5">
+                      DM me if you want to research together!
+                    </p>
+                  </div>
                 </div>
               </div>
+            </div>
+            <div className="p-7">
+              <h3 className="text-lg font-bold text-foreground mb-2">
+                Increase Your Network
+              </h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Learn from each other, join other organizations, start new organizations, or create your own research team!
+              </p>
             </div>
           </div>
         </div>
