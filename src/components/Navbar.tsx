@@ -7,7 +7,7 @@ const Navbar = () => {
     { label: "Research Opportunities", href: "/research-opportunities" },
     { label: "Teen Research Conference", href: "#programs" },
     { label: "Scholarships", href: "#programs" },
-    { label: "Our Team", href: "#team" },
+    { label: "Our Team", href: "/our-team" },
     { label: "About Us", href: "#about" },
   ];
 
