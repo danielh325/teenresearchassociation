@@ -120,7 +120,7 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          <div className="relative w-80 h-56 sm:w-[500px] sm:h-72 md:w-[620px] md:h-[340px] flex-shrink-0">
+          <div className="relative w-72 h-52 sm:w-[440px] sm:h-64 md:w-[540px] md:h-[300px] flex-shrink-0">
             {influenceLogos.map((item, index) => {
               const positions = [
                 // Row 1 — 4 logos across top, staggered heights
