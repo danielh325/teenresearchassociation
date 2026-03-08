@@ -184,18 +184,20 @@ const SocialIcon = ({ type }: { type: string }) => {
 
 const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boolean }) => {
   return (
-    <article className={`group relative rounded-2xl border p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
+    <article className={`group relative rounded-2xl border p-6 pb-7 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
       accent
-        ? "bg-primary/[0.04] border-primary/20 hover:shadow-primary/10"
+        ? "bg-gradient-to-br from-primary/[0.06] to-background border-primary/20 hover:shadow-primary/10"
         : "bg-background border-border/60 hover:shadow-foreground/[0.04]"
     }`}>
-      {/* Subtle accent gradient on hover */}
-      {accent && (
-        <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-[60px] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-      )}
+      {/* Ambient glow */}
+      <div className={`absolute -top-10 -right-10 w-40 h-40 rounded-full blur-[80px] transition-opacity duration-500 ${
+        accent ? "bg-primary/15 opacity-100" : "bg-primary/10 opacity-0 group-hover:opacity-60"
+      }`} />
 
       {/* Photo */}
-      <div className="w-20 h-20 rounded-2xl overflow-hidden mb-5 ring-2 ring-border/40 group-hover:ring-primary/30 transition-all duration-300">
+      <div className={`w-24 h-24 rounded-2xl overflow-hidden mb-5 ring-2 transition-all duration-300 ${
+        accent ? "ring-primary/30 group-hover:ring-primary/50" : "ring-border/40 group-hover:ring-primary/30"
+      }`}>
         <img
           src={member.image}
           alt={member.name}
@@ -204,18 +206,21 @@ const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boo
       </div>
 
       {/* Name & Role */}
-      <h3 className="text-lg font-semibold text-foreground leading-tight tracking-tight">
+      <h3 className="text-lg font-semibold text-foreground leading-tight tracking-tight group-hover:text-primary transition-colors duration-300">
         {member.name}
       </h3>
-      <p className={`text-[13px] mt-0.5 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
+      <p className={`text-[13px] mt-1 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
         {member.role}
       </p>
 
+      {/* Divider */}
+      <div className={`w-8 h-[2px] mb-4 transition-all duration-300 group-hover:w-12 ${accent ? "bg-primary/40" : "bg-border group-hover:bg-primary/30"}`} />
+
       {/* Bullets */}
-      <ul className="space-y-2 mb-5">
+      <ul className="space-y-2.5 mb-5">
         {member.bullets.map((bullet, i) => (
-          <li key={i} className="text-[12px] text-muted-foreground/70 leading-relaxed flex gap-2">
-            <span className="text-primary/40 mt-[2px] flex-shrink-0">•</span>
+          <li key={i} className="text-[12.5px] text-muted-foreground/70 leading-relaxed flex gap-2.5">
+            <span className="text-primary/50 mt-[3px] flex-shrink-0 text-[8px]">●</span>
             <span>{bullet}</span>
           </li>
         ))}
@@ -304,8 +309,8 @@ const OurTeam = () => {
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-14">
-              {co2.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {co2.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
           </div>
@@ -333,8 +338,8 @@ const OurTeam = () => {
 
           <div className="hidden md:grid grid-cols-3 gap-5 items-start max-w-6xl mx-auto">
             <div className="flex flex-col gap-5">
-              {cd1.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {cd1.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-16">
@@ -343,8 +348,8 @@ const OurTeam = () => {
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-8">
-              {cd3.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {cd3.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
           </div>
