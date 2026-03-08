@@ -87,40 +87,42 @@ const GlobalReachSection = () => {
           </div>
         </div>
 
-        {/* Global Influence */}
-        <div className="text-center mb-10">
-          <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-            <path d="M4 22h16" />
-            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
-          </svg>
-          <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
-            Global Influence
-          </h3>
-          <p className="text-muted-foreground text-base leading-relaxed max-w-lg mx-auto mb-14">
-            Our members have participated in multiple national and international science competitions and prestigious research programs.
-          </p>
-        </div>
+        {/* Global Influence - horizontal layout */}
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-14">
+          {/* Text - left side */}
+          <div className="text-center md:text-left flex-shrink-0 max-w-xs">
+            <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto md:mx-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
+              Global Influence
+            </h3>
+            <p className="text-muted-foreground text-base leading-relaxed">
+              Our members have participated in multiple national and international science competitions and prestigious research programs.
+            </p>
+          </div>
 
-        {/* Cloud logo cluster */}
-        <div className="relative w-full max-w-2xl mx-auto" style={{ height: "280px" }}>
-          {competitions.map((comp) => (
-            <div
-              key={comp.name}
-              className={`absolute hover:scale-110 transition-transform duration-300 cursor-pointer ${comp.translate}`}
-              style={{ top: comp.top, left: comp.left }}
-              title={comp.name}
-            >
-              <img
-                src={comp.logo}
-                alt={comp.name}
-                className={`${comp.size} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
-              />
-            </div>
-          ))}
+          {/* Cloud cluster - right side */}
+          <div className="grid grid-cols-3 gap-3 md:gap-4 place-items-center">
+            {competitions.map((comp) => (
+              <div
+                key={comp.name}
+                className="hover:scale-110 transition-transform duration-300 cursor-pointer p-2 md:p-3"
+                title={comp.name}
+              >
+                <img
+                  src={comp.logo}
+                  alt={comp.name}
+                  className={`${comp.size} h-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-300`}
+                />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
