@@ -1,17 +1,12 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
+import hero1 from "@/assets/hero-1.png";
+import hero2 from "@/assets/hero-2.png";
+import hero3 from "@/assets/hero-3.png";
+import hero4 from "@/assets/hero-4.png";
 
-const heroImages = [
-  // EUCYS-style conference with flags on stage
-  "https://images.unsplash.com/photo-1587825140708-dfaf18c4e236?w=1920&q=80",
-  // Grand awards ceremony with stage lights
-  "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1920&q=80",
-  // Researcher in lab with protective equipment
-  "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=1920&q=80",
-  // Young scientist doing research in lab
-  "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1920&q=80",
-];
+const heroImages = [hero1, hero2, hero3, hero4];
 
 const HeroSection = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
