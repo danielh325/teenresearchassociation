@@ -28,23 +28,15 @@ const countries = [
 const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
 
-const competitions = [
-  { name: "Regeneron ISEF", logo: isefLogo, size: "w-20 md:w-28" },
-  { name: "EUCYS", logo: eucysLogo, size: "w-14 md:w-18" },
-  { name: "Regeneron STS", logo: stsLogo, size: "w-18 md:w-24" },
-  { name: "Google Science Fair", logo: googleSfLogo, size: "w-16 md:w-20" },
-  { name: "Science Olympiad", logo: scienceOlympiadLogo, size: "w-14 md:w-18" },
-  { name: "MIT THINK", logo: mitThinkLogo, size: "w-14 md:w-18" },
-];
-
 const GlobalReachSection = () => {
   const row1 = countries.slice(0, 5);
   const row2 = countries.slice(5, 11);
   const row3 = countries.slice(11, 16);
 
   return (
-    <section className="py-24 bg-secondary/50">
-      <div className="container mx-auto px-6">
+    <section className="py-24 glass-section relative">
+      <div className="absolute inset-0 bg-gradient-to-t from-white/30 via-transparent to-white/20 pointer-events-none" />
+      <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16">
           <p className="section-label">GLOBAL REACH</p>
@@ -77,7 +69,7 @@ const GlobalReachSection = () => {
                 {row.map((country) => (
                   <div
                     key={country.code}
-                    className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
+                    className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white/80 hover:scale-110 transition-transform cursor-pointer flex-shrink-0 backdrop-blur-sm"
                     title={country.name}
                   >
                     <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
@@ -88,9 +80,8 @@ const GlobalReachSection = () => {
           </div>
         </div>
 
-        {/* Global Influence - horizontal layout */}
+        {/* Global Influence */}
         <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-14">
-          {/* Text - left side */}
           <div className="text-center md:text-left flex-shrink-0 max-w-xs">
             <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto md:mx-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
@@ -108,7 +99,6 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          {/* Cloud cluster - right side */}
           <div className="relative w-56 h-56 md:w-72 md:h-72 flex-shrink-0">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 hover:scale-110 transition-transform duration-300 cursor-pointer" title="Regeneron ISEF">
               <img src={isefLogo} alt="Regeneron ISEF" className="w-18 md:w-22 h-auto object-contain opacity-80 hover:opacity-100 transition-opacity" />

@@ -23,20 +23,20 @@ const row2 = [
 
 const PartnersSection = () => {
   return (
-    <section className="py-24 bg-secondary/50">
-      <div className="container mx-auto px-6">
+    <section className="py-24 glass-section-strong relative">
+      <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-white/30 pointer-events-none" />
+      <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <p className="section-label">OUR PARTNERS</p>
           <h2 className="section-title">Partnered Nonprofit Organizations</h2>
         </div>
 
-        {/* Row 1: 6 logos */}
         <div className="flex flex-wrap justify-center gap-8 md:gap-12 mb-10">
           {row1.map((partner, index) => (
             <a
               key={index}
               href="#"
-              className="w-24 h-24 md:w-28 md:h-28 rounded-full bg-white/80 backdrop-blur-sm border border-black/[0.05] shadow-md shadow-black/[0.04] flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-lg transition-all duration-300"
+              className="w-24 h-24 md:w-28 md:h-28 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
               title={partner.name}
             >
               <img
@@ -48,13 +48,12 @@ const PartnersSection = () => {
           ))}
         </div>
 
-        {/* Row 2: 2 logos centered */}
         <div className="flex flex-wrap justify-center gap-8 md:gap-12">
           {row2.map((partner, index) => (
             <a
               key={index}
               href="#"
-              className="w-24 h-24 md:w-28 md:h-28 rounded-full bg-white/80 backdrop-blur-sm border border-black/[0.05] shadow-md shadow-black/[0.04] flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-lg transition-all duration-300"
+              className="w-24 h-24 md:w-28 md:h-28 rounded-full glass-card-strong flex items-center justify-center overflow-hidden hover:scale-110 hover:shadow-xl transition-all duration-300"
               title={partner.name}
             >
               <img

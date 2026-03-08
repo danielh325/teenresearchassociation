@@ -40,8 +40,9 @@ const programs = [
 
 const ProgramsSection = () => {
   return (
-    <section id="programs" className="py-24 bg-background">
-      <div className="container mx-auto px-6">
+    <section id="programs" className="py-24 glass-section-strong relative">
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.02] via-transparent to-primary/[0.03] pointer-events-none" />
+      <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <p className="section-label">OUR PROGRAMS</p>
           <h2 className="section-title">Programs We Offer</h2>
@@ -58,7 +59,7 @@ const ProgramsSection = () => {
               className="group block relative"
             >
               {/* Card container */}
-              <div className="relative rounded-3xl overflow-hidden shadow-lg shadow-black/[0.06] border border-black/[0.04]">
+              <div className="relative rounded-3xl overflow-hidden glass-card-strong">
                 {/* Image */}
                 <div className="aspect-[3/4] relative overflow-hidden">
                   <img
@@ -83,7 +84,7 @@ const ProgramsSection = () => {
                 {/* Hover overlay: glass panel slides up */}
                 <div className="absolute inset-0 flex flex-col justify-end translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out">
                   {/* Frosted glass background */}
-                  <div className="bg-white/80 backdrop-blur-2xl border-t border-white/50 p-6 pt-8 rounded-t-3xl max-h-[75%] overflow-y-auto">
+                  <div className="bg-white/75 backdrop-blur-2xl border-t border-white/60 p-6 pt-8 rounded-t-3xl max-h-[75%] overflow-y-auto">
                     <h3 className="text-xl font-bold text-foreground mb-4 uppercase tracking-wide">
                       {program.title}
                     </h3>
