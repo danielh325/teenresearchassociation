@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
-import { Button } from "./ui/button";
 import logoIcon from "@/assets/logo-icon.png";
 
 const heroImages = [
@@ -36,59 +35,56 @@ const HeroSection = () => {
               alt="Hero background"
               className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-white/50 backdrop-blur-[2px]" />
+            <div className="absolute inset-0 bg-black/55" />
           </div>
         ))}
       </div>
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 text-center">
-        {/* Logo */}
+        {/* Logo Badge */}
         <div className="mb-8 flex justify-center">
-          <div className="bg-white/60 backdrop-blur-xl rounded-3xl p-6 shadow-lg shadow-black/[0.04] border border-white/70">
-            <img src={logoIcon} alt="Teen Research Association" className="w-24 h-24 md:w-28 md:h-28 mx-auto mb-3" />
-            <p className="text-xs text-foreground/70 tracking-[0.15em] uppercase font-medium">Teen Research Association</p>
-            <p className="text-xs text-primary mt-1 font-medium">Since 2023</p>
+          <div className="w-44 h-44 md:w-52 md:h-52 rounded-full bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-sm flex flex-col items-center justify-center border border-white/20">
+            <img src={logoIcon} alt="Logo" className="w-16 h-16 md:w-20 md:h-20 mb-2" />
+            <p className="text-[10px] md:text-xs text-white/80 tracking-[0.15em] uppercase font-medium">Teen Research Association</p>
+            <p className="text-[10px] md:text-xs text-white/60 mt-0.5 tracking-wider">SINCE 2023</p>
           </div>
         </div>
 
         {/* Title */}
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 max-w-4xl mx-auto leading-tight">
+        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-4xl mx-auto leading-tight">
           The Most Elite Community of
           <br />
-          <span className="text-gradient">Teen Researchers</span>
+          Teen Researchers
         </h1>
 
         {/* Description */}
-        <p className="text-foreground/60 text-lg md:text-xl max-w-3xl mx-auto mb-10 leading-relaxed">
+        <p className="text-white/80 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
           Teen Research Association is a 501(c)(3) nonprofit organization and a strong community of passionate teen
           researchers. By forming a strong group of teen researchers, Teen Research Association hopes to strengthen
           teen researchers' voice in the scientific community and open more opportunities for future generations of
           teenage researchers.
         </p>
 
-        {/* CTA Buttons */}
-        <div className="flex flex-wrap items-center justify-center gap-4">
-          <Button
-            variant="outline"
-            className="rounded-full px-8 h-12 text-foreground border-foreground/15 bg-white/50 backdrop-blur-sm hover:bg-white/70 font-medium"
-          >
+        {/* CTA Buttons — simple text style like the original */}
+        <div className="flex flex-wrap items-center justify-center gap-8">
+          <a href="#programs" className="text-white font-medium text-base hover:text-white/80 transition-colors underline underline-offset-4 decoration-white/40">
             Learn More
-          </Button>
-          <Button className="rounded-full px-8 h-12 bg-primary text-primary-foreground hover:bg-primary/90 font-medium shadow-lg shadow-primary/25 group">
+          </a>
+          <a href="#apply" className="text-white font-medium text-base hover:text-white/80 transition-colors flex items-center gap-2">
             Apply for Membership
-            <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-          </Button>
+            <ArrowRight className="w-4 h-4" />
+          </a>
         </div>
       </div>
 
       {/* Navigation Arrows */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex gap-4 z-20">
-        <button onClick={prevSlide} className="hero-nav-btn shadow-lg shadow-primary/20">
-          <ChevronLeft className="w-6 h-6" />
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex gap-3 z-20">
+        <button onClick={prevSlide} className="w-11 h-11 rounded-full bg-primary flex items-center justify-center text-primary-foreground hover:bg-primary/90 transition-colors cursor-pointer">
+          <ChevronLeft className="w-5 h-5" />
         </button>
-        <button onClick={nextSlide} className="hero-nav-btn shadow-lg shadow-primary/20">
-          <ChevronRight className="w-6 h-6" />
+        <button onClick={nextSlide} className="w-11 h-11 rounded-full bg-primary flex items-center justify-center text-primary-foreground hover:bg-primary/90 transition-colors cursor-pointer">
+          <ChevronRight className="w-5 h-5" />
         </button>
       </div>
     </section>
