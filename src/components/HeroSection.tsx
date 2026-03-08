@@ -44,9 +44,7 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6 text-center">
         {/* Logo Badge */}
         <div className="mb-8 flex justify-center">
-          <div className="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-sm flex items-center justify-center border border-white/20">
-            <img src={logoVertical} alt="Teen Research Association" className="w-36 md:w-44" />
-          </div>
+          <img src={logoVertical} alt="Teen Research Association" className="w-40 md:w-48" />
         </div>
 
         {/* Title */}
