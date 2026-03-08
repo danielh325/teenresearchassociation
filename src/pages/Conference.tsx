@@ -1,7 +1,13 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
+import scheduleImg from "@/assets/conference/schedule.jpg";
+import locationImg from "@/assets/conference/location.jpg";
+import workshopsImg from "@/assets/conference/workshops.jpg";
+import talksImg from "@/assets/conference/talks.jpg";
+import showcaseImg from "@/assets/conference/showcase.jpg";
+import submitImg from "@/assets/conference/submit.jpg";
 
 const Conference = () => {
   return (
@@ -16,7 +22,7 @@ const Conference = () => {
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-primary text-sm font-medium mb-4">June 2024</p>
+              <p className="text-primary text-sm font-medium mb-4">June 2025</p>
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight">
                 Teen Research
                 <br />
@@ -51,9 +57,9 @@ const Conference = () => {
       </section>
 
       {/* Bento Grid - Light Mode */}
-      <section className="py-24 bg-background">
+      <section className="py-20 bg-background">
         <div className="container mx-auto px-6">
-          <div className="mb-16">
+          <div className="mb-14">
             <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium mb-4">
               Schedule
             </span>
@@ -65,23 +71,35 @@ const Conference = () => {
           {/* Bento Row 1 */}
           <div className="grid md:grid-cols-12 gap-4 mb-4">
             {/* Schedule - Large */}
-            <div className="md:col-span-7 relative rounded-3xl overflow-hidden bg-gradient-to-br from-foreground to-foreground/90 p-8 min-h-[320px] flex flex-col justify-end group">
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute top-0 right-0 w-40 h-40 bg-primary/20 rounded-full blur-[80px]" />
-              <span className="relative text-white/50 text-xs font-medium mb-2">Who to expect</span>
-              <h3 className="relative text-white text-3xl md:text-4xl font-bold">Schedule</h3>
-              <p className="relative text-white/40 text-sm mt-2 max-w-xs">
-                The biggest research conference for middle school & high school students
-              </p>
+            <div className="md:col-span-7 relative rounded-3xl overflow-hidden min-h-[340px] flex flex-col justify-end group">
+              <img src={scheduleImg} alt="Conference schedule" className="absolute inset-0 w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
+              <div className="relative p-8">
+                <span className="text-white/60 text-xs font-medium mb-2 block">Who to expect</span>
+                <h3 className="text-white text-3xl md:text-4xl font-bold">Schedule</h3>
+                <p className="text-white/50 text-sm mt-2 max-w-xs">
+                  The biggest research conference for middle school & high school students
+                </p>
+              </div>
             </div>
 
             {/* Location */}
-            <div className="md:col-span-5 rounded-3xl overflow-hidden bg-gradient-to-br from-primary/5 to-primary/10 border border-border/60 p-8 min-h-[320px] flex flex-col group">
-              <span className="text-muted-foreground/50 text-xs font-medium mb-2">Speakers</span>
-              <h3 className="text-foreground text-2xl font-bold mb-auto">Location</h3>
-              <p className="text-muted-foreground/60 text-sm">
-                See where the event will take place and plan ahead (not set yet)
-              </p>
+            <div className="md:col-span-5 relative rounded-3xl overflow-hidden min-h-[340px] flex flex-col group">
+              <img src={locationImg} alt="ICS Addis Ababa campus" className="absolute inset-0 w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/5" />
+              <div className="relative p-8 flex flex-col h-full">
+                <span className="text-white/60 text-xs font-medium mb-2">Venue</span>
+                <h3 className="text-white text-2xl font-bold">Location</h3>
+                <div className="mt-auto">
+                  <div className="flex items-center gap-2 mb-2">
+                    <MapPin className="w-4 h-4 text-primary" />
+                    <span className="text-white font-medium text-sm">ICS Addis Ababa</span>
+                  </div>
+                  <p className="text-white/50 text-sm">
+                    International Community School of Addis Ababa, Ethiopia
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -89,17 +107,20 @@ const Conference = () => {
           <div className="grid md:grid-cols-12 gap-4 mb-4">
             <div className="md:col-span-5" />
             {/* Submit your project */}
-            <div className="md:col-span-7 rounded-3xl overflow-hidden bg-gradient-to-br from-foreground via-foreground/95 to-primary/30 p-8 min-h-[240px] flex flex-col justify-end group relative">
-              <div className="absolute top-0 left-1/2 w-60 h-60 bg-primary/15 rounded-full blur-[80px]" />
-              <span className="relative text-white/50 text-xs font-medium mb-2">Booking</span>
-              <div className="relative flex items-end justify-between">
-                <h3 className="text-white text-2xl md:text-3xl font-bold">
-                  Submit your
-                  <br />
-                  project
-                </h3>
-                <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground">
-                  <ArrowUpRight className="w-5 h-5" />
+            <div className="md:col-span-7 relative rounded-3xl overflow-hidden min-h-[260px] flex flex-col justify-end group">
+              <img src={submitImg} alt="Submit your research project" className="absolute inset-0 w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
+              <div className="relative p-8">
+                <span className="text-white/60 text-xs font-medium mb-2 block">Booking</span>
+                <div className="flex items-end justify-between">
+                  <h3 className="text-white text-2xl md:text-3xl font-bold">
+                    Submit your
+                    <br />
+                    project
+                  </h3>
+                  <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/30">
+                    <ArrowUpRight className="w-5 h-5" />
+                  </div>
                 </div>
               </div>
             </div>
@@ -108,50 +129,59 @@ const Conference = () => {
           {/* Bento Row 3 */}
           <div className="grid md:grid-cols-3 gap-4">
             {/* Workshops */}
-            <div className="rounded-3xl overflow-hidden bg-gradient-to-br from-primary/5 to-background border border-border/60 p-8 min-h-[280px] flex flex-col justify-end group hover:shadow-lg hover:shadow-primary/5 transition-all duration-300">
-              <span className="text-muted-foreground/50 text-xs font-medium mb-auto">Learn</span>
-              <div className="flex items-center gap-3 mb-2">
-                <h3 className="text-foreground text-xl font-bold">Workshops</h3>
-                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                  <ArrowRight className="w-4 h-4" />
+            <div className="relative rounded-3xl overflow-hidden min-h-[300px] flex flex-col justify-end group hover:shadow-xl transition-all duration-300">
+              <img src={workshopsImg} alt="Research workshops" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/5" />
+              <div className="relative p-8">
+                <span className="text-white/60 text-xs font-medium mb-3 block">Learn</span>
+                <div className="flex items-center gap-3 mb-2">
+                  <h3 className="text-white text-xl font-bold">Workshops</h3>
+                  <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                    <ArrowRight className="w-4 h-4" />
+                  </div>
                 </div>
+                <p className="text-white/50 text-sm">
+                  Reserve your place at one of this year's top research gatherings.
+                </p>
               </div>
-              <p className="text-muted-foreground/60 text-sm">
-                Reserve your place at one of this year's top research gatherings.
-              </p>
             </div>
 
             {/* Exclusive Talks */}
-            <div className="rounded-3xl overflow-hidden bg-gradient-to-br from-foreground to-foreground/90 p-8 min-h-[280px] flex flex-col justify-end group hover:shadow-lg transition-all duration-300 relative">
-              <div className="absolute bottom-0 right-0 w-32 h-32 bg-primary/20 rounded-full blur-[60px]" />
-              <span className="relative text-white/50 text-xs font-medium mb-auto">Extras</span>
-              <div className="relative flex items-center gap-3 mb-2">
-                <h3 className="text-white text-xl font-bold">Exclusive Talks</h3>
-                <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                  <ArrowRight className="w-4 h-4" />
+            <div className="relative rounded-3xl overflow-hidden min-h-[300px] flex flex-col justify-end group hover:shadow-xl transition-all duration-300">
+              <img src={talksImg} alt="Exclusive talks" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/5" />
+              <div className="relative p-8">
+                <span className="text-white/60 text-xs font-medium mb-3 block">Extras</span>
+                <div className="flex items-center gap-3 mb-2">
+                  <h3 className="text-white text-xl font-bold">Exclusive Talks</h3>
+                  <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                    <ArrowRight className="w-4 h-4" />
+                  </div>
                 </div>
+                <p className="text-white/50 text-sm">
+                  Gain knowledge from specialists and pioneers in the industry.
+                </p>
               </div>
-              <p className="relative text-white/40 text-sm">
-                Gain knowledge from specialists and pioneers in the industry.
-              </p>
             </div>
 
             {/* Project Showcase */}
-            <div className="rounded-3xl overflow-hidden bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/20 p-8 min-h-[280px] flex flex-col justify-end group hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-              <span className="text-primary/50 text-xs font-medium mb-auto">Discover</span>
-              <div className="flex items-center gap-3 mb-2">
-                <h3 className="text-foreground text-xl font-bold">
-                  Project
-                  <br />
-                  Showcase
-                </h3>
-                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                  <ArrowRight className="w-4 h-4" />
+            <div className="relative rounded-3xl overflow-hidden min-h-[300px] flex flex-col justify-end group hover:shadow-xl transition-all duration-300">
+              <img src={showcaseImg} alt="Project showcase" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/5" />
+              <div className="relative p-8">
+                <span className="text-white/60 text-xs font-medium mb-3 block">Discover</span>
+                <div className="flex items-center gap-3 mb-2">
+                  <h3 className="text-white text-xl font-bold">
+                    Project Showcase
+                  </h3>
+                  <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                    <ArrowRight className="w-4 h-4" />
+                  </div>
                 </div>
+                <p className="text-white/50 text-sm">
+                  Showcasing the best research project received for the conference.
+                </p>
               </div>
-              <p className="text-muted-foreground/60 text-sm">
-                Showcasing the best research project received for the conference.
-              </p>
             </div>
           </div>
         </div>
