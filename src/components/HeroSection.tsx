@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
+import logoVertical from "@/assets/logo-vertical.png";
 
 const heroImages = [
   "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=80",
@@ -42,21 +43,9 @@ const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 text-center">
-        {/* Logo Badge */}
+        {/* Logo */}
         <div className="mb-8 flex justify-center">
-          <div className="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-primary/30 to-primary/10 backdrop-blur-sm flex items-center justify-center border border-primary/30">
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-2">
-                <svg viewBox="0 0 64 64" className="w-full h-full text-foreground">
-                  <circle cx="32" cy="20" r="12" fill="none" stroke="currentColor" strokeWidth="2"/>
-                  <path d="M16 50c0-8.8 7.2-16 16-16s16 7.2 16 16" fill="none" stroke="currentColor" strokeWidth="2"/>
-                  <path d="M20 16c-4-4-4-12 4-12M44 16c4-4 4-12-4-12" fill="none" stroke="currentColor" strokeWidth="1.5"/>
-                </svg>
-              </div>
-              <p className="text-xs text-foreground/80 tracking-wider">TEEN RESEARCH ASSOCIATION</p>
-              <p className="text-xs text-primary mt-1">SINCE 2023</p>
-            </div>
-          </div>
+          <img src={logoVertical} alt="Teen Research Association" className="w-48 md:w-56" />
         </div>
 
         {/* Title */}

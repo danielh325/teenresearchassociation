@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "./ui/button";
+import logo from "@/assets/logo-horizontal.png";
 
 const Navbar = () => {
   const navLinks = [
@@ -15,15 +16,8 @@ const Navbar = () => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-              <span className="text-primary font-bold text-lg">TR</span>
-            </div>
-            <span className="text-foreground font-semibold text-sm hidden md:block">
-              TEEN RESEARCH ASSOCIATION
-              <br />
-              <span className="text-xs text-muted-foreground font-normal">SINCE 2023</span>
-            </span>
+          <a href="/" className="flex items-center">
+            <img src={logo} alt="Teen Research Association" className="h-10 md:h-12" />
           </a>
 
           {/* Navigation Links */}
