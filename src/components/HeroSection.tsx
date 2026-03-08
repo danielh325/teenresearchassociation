@@ -3,9 +3,14 @@ import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
 
 const heroImages = [
-  "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=80",
-  "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1920&q=80",
-  "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1920&q=80",
+  // EUCYS-style conference with flags on stage
+  "https://images.unsplash.com/photo-1587825140708-dfaf18c4e236?w=1920&q=80",
+  // Grand awards ceremony with stage lights
+  "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1920&q=80",
+  // Researcher in lab with protective equipment
+  "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=1920&q=80",
+  // Young scientist doing research in lab
+  "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1920&q=80",
 ];
 
 const HeroSection = () => {
@@ -35,7 +40,7 @@ const HeroSection = () => {
               alt="Hero background"
               className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-black/55" />
+            <div className="absolute inset-0 bg-black/65" />
           </div>
         ))}
       </div>
@@ -48,14 +53,14 @@ const HeroSection = () => {
         </div>
 
         {/* Title */}
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-4xl mx-auto leading-tight">
+        <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold text-white mb-6 max-w-4xl mx-auto leading-tight drop-shadow-lg">
           The Most Elite Community of
           <br />
           Teen Researchers
         </h1>
 
         {/* Description */}
-        <p className="text-white/80 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
+        <p className="text-white/85 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed font-medium drop-shadow-sm">
           Teen Research Association is a 501(c)(3) nonprofit organization and a strong community of passionate teen
           researchers. By forming a strong group of teen researchers, Teen Research Association hopes to strengthen
           teen researchers' voice in the scientific community and open more opportunities for future generations of
