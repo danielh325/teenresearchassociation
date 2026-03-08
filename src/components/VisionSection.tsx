@@ -17,7 +17,7 @@ const VisionSection = () => {
               <div className="relative">
                 <div className="absolute inset-0 bg-primary/10 rounded-2xl blur-2xl scale-110" />
                 <div className="relative bg-card/90 backdrop-blur-sm rounded-2xl px-8 py-5 border border-border/40 shadow-lg shadow-primary/[0.05]">
-                  <p className="text-4xl font-bold text-primary leading-none">0h+</p>
+                  <p className="text-4xl font-bold text-primary leading-none">348h+</p>
                   <p className="text-muted-foreground text-xs mt-1 font-medium">Research Experience</p>
                 </div>
                 <div className="absolute -bottom-3 left-4 right-4 h-8 bg-primary/[0.04] rounded-2xl -z-10" />
