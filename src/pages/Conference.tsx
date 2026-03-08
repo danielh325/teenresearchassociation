@@ -8,6 +8,10 @@ import workshopsImg from "@/assets/conference/workshops.jpg";
 import talksImg from "@/assets/conference/talks.jpg";
 import showcaseImg from "@/assets/conference/showcase.jpg";
 import submitImg from "@/assets/conference/submit.jpg";
+import ScheduleFAQSection from "@/components/conference/ScheduleFAQSection";
+import WorkshopsSection from "@/components/conference/WorkshopsSection";
+import SpeakersSection from "@/components/conference/SpeakersSection";
+import ProjectSubmissionSection from "@/components/conference/ProjectSubmissionSection";
 
 const Conference = () => {
   return (
@@ -186,6 +190,11 @@ const Conference = () => {
           </div>
         </div>
       </section>
+
+      <ScheduleFAQSection />
+      <WorkshopsSection />
+      <SpeakersSection />
+      <ProjectSubmissionSection />
 
       <Footer />
     </div>
