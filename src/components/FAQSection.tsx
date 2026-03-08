@@ -30,27 +30,27 @@ const faqs = [
 
 const FAQSection = () => {
   return (
-    <section className="py-24 glass-section relative">
+    <section className="py-16 sm:py-24 glass-section relative">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-white/20 pointer-events-none" />
-      <div className="container mx-auto px-6 max-w-3xl relative z-10">
-        <div className="text-center mb-16">
+      <div className="container mx-auto px-4 sm:px-6 max-w-3xl relative z-10">
+        <div className="text-center mb-10 sm:mb-16">
           <p className="section-label">FAQ</p>
-          <h2 className="section-title">
+          <h2 className="section-title text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
             Here are the answers to the most frequently asked questions
           </h2>
         </div>
 
-        <Accordion type="single" collapsible className="space-y-4">
+        <Accordion type="single" collapsible className="space-y-3 sm:space-y-4">
           {faqs.map((faq, index) => (
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              className="glass-card-strong rounded-2xl px-6"
+              className="glass-card-strong rounded-2xl px-4 sm:px-6"
             >
-              <AccordionTrigger className="text-left text-foreground font-semibold py-6 hover:no-underline">
+              <AccordionTrigger className="text-left text-foreground font-semibold text-sm sm:text-base py-5 sm:py-6 hover:no-underline">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground pb-6">
+              <AccordionContent className="text-muted-foreground text-sm pb-5 sm:pb-6">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
