@@ -97,87 +97,98 @@ const mentors: Mentor[] = [
   },
 ];
 
-const MentorCard = ({ mentor, index }: { mentor: Mentor; index: number }) => {
+const MentorCard = ({ mentor }: { mentor: Mentor }) => {
   return (
-    <article className="group relative">
-      {/* Number */}
-      <span className="absolute -left-2 -top-3 text-[10px] font-mono text-muted-foreground/40 tracking-widest">
-        {String(index + 1).padStart(2, "0")}
-      </span>
+    <article className="group bg-background rounded-2xl border border-border/60 p-6 hover:shadow-lg hover:shadow-foreground/[0.04] hover:-translate-y-1 transition-all duration-500">
+      {/* Category */}
+      <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground/50 font-medium mb-4">
+        {mentor.category}
+      </p>
 
-      <div className="border-t border-border/60 pt-8 pb-10">
-        {/* Category */}
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground/50 font-medium mb-4">
-          {mentor.category}
-        </p>
+      {/* Name */}
+      <h3 className="text-lg font-semibold text-foreground leading-tight mb-1 tracking-tight">
+        {mentor.name}
+      </h3>
 
-        {/* Name */}
-        <h3 className="text-xl md:text-2xl font-semibold text-foreground leading-tight mb-1 tracking-tight">
-          {mentor.name}
-        </h3>
+      {/* Title & Institution */}
+      <p className="text-[13px] text-muted-foreground leading-relaxed">
+        {mentor.title}
+      </p>
+      <p className="text-[11px] text-muted-foreground/40 mb-5">
+        {mentor.institution}
+      </p>
 
-        {/* Title & Institution */}
-        <p className="text-sm text-muted-foreground leading-relaxed mb-1">
-          {mentor.title}
-        </p>
-        <p className="text-xs text-muted-foreground/50 mb-6">
-          {mentor.institution}
-        </p>
+      {/* Bio */}
+      <p className="text-[13px] text-muted-foreground/70 leading-[1.8] mb-5">
+        {mentor.bio}
+      </p>
 
-        {/* Bio */}
-        <p className="text-sm text-muted-foreground/80 leading-[1.8] mb-6 max-w-xl">
-          {mentor.bio}
-        </p>
+      {/* Expertise — inline */}
+      <p className="text-[11px] text-muted-foreground/35 leading-relaxed mb-4">
+        {mentor.expertise.join(" · ")}
+      </p>
 
-        {/* Expertise — simple inline text */}
-        <p className="text-xs text-muted-foreground/40 leading-relaxed">
-          {mentor.expertise.join(" · ")}
-        </p>
-
-        {/* Highlight */}
-        <p className="mt-4 text-xs font-medium text-foreground/70 italic">
-          "{mentor.highlight}"
-        </p>
-      </div>
+      {/* Highlight */}
+      <p className="text-[11px] font-medium text-foreground/60 italic">
+        "{mentor.highlight}"
+      </p>
     </article>
   );
 };
 
 const ResearchOpportunities = () => {
+  const col1 = mentors.filter((_, i) => i % 3 === 0);
+  const col2 = mentors.filter((_, i) => i % 3 === 1);
+  const col3 = mentors.filter((_, i) => i % 3 === 2);
+
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-secondary/30">
       <Navbar />
 
-      {/* Hero */}
+      {/* Hero — with color */}
       <section className="relative pt-40 pb-32 bg-foreground overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,hsl(var(--primary)/0.08),transparent_60%)]" />
+        {/* Colored ambient blurs */}
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/15 rounded-full blur-[140px]" />
+        <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-primary/8 rounded-full blur-[120px]" />
+        <div className="absolute top-1/2 right-1/3 w-[300px] h-[300px] bg-accent/10 rounded-full blur-[100px]" />
 
         <div className="container mx-auto px-6 relative z-10">
-          <p className="text-[11px] uppercase tracking-[0.3em] text-white/30 font-medium mb-8">
-            Research Mentorship
-          </p>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.05] backdrop-blur-sm mb-10">
+            <div className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+            <span className="text-[11px] uppercase tracking-[0.25em] text-white/50 font-medium">
+              Research Mentorship
+            </span>
+          </div>
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight max-w-3xl">
             Work with
             <br />
             world-leading
             <br />
-            <span className="text-white/40">professors.</span>
+            <span className="text-primary">professors.</span>
           </h1>
 
           <p className="text-white/40 text-lg mt-8 max-w-lg leading-relaxed">
             Get matched with distinguished researchers from Addis Ababa University and international institutions.
           </p>
 
-          <a
-            href="#mentors"
-            className="inline-flex items-center gap-2 mt-10 text-sm text-white/60 hover:text-white transition-colors group/link"
-          >
-            View mentors
-            <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
-          </a>
+          <div className="flex items-center gap-4 mt-10">
+            <a
+              href="#mentors"
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/25"
+            >
+              Explore Mentors
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="#mentors"
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-full border border-white/10 bg-white/[0.05] backdrop-blur-sm text-white/60 text-sm font-medium hover:bg-white/10 hover:text-white/80 transition-all"
+            >
+              Learn More
+            </a>
+          </div>
 
-          {/* Stats — minimal */}
+          {/* Stats */}
           <div className="flex gap-16 mt-20">
             {[
               ["9", "Mentors"],
@@ -193,19 +204,41 @@ const ResearchOpportunities = () => {
         </div>
       </section>
 
-      {/* Mentors */}
+      {/* Mentors — Masonry */}
       <section id="mentors" className="py-24 md:py-32">
-        <div className="container mx-auto px-6 max-w-4xl">
-          <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground/40 font-medium mb-2">
-            Our Mentors
-          </p>
-          <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight mb-20">
-            Distinguished Faculty
-          </h2>
+        <div className="container mx-auto px-6">
+          <div className="max-w-4xl mx-auto mb-20">
+            <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground/40 font-medium mb-2">
+              Our Mentors
+            </p>
+            <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
+              Distinguished Faculty
+            </h2>
+          </div>
 
-          <div className="space-y-0">
-            {mentors.map((mentor, i) => (
-              <MentorCard key={mentor.name} mentor={mentor} index={i} />
+          {/* Desktop masonry */}
+          <div className="hidden md:grid grid-cols-3 gap-5 items-start max-w-6xl mx-auto">
+            <div className="flex flex-col gap-5">
+              {col1.map((mentor) => (
+                <MentorCard key={mentor.name} mentor={mentor} />
+              ))}
+            </div>
+            <div className="flex flex-col gap-5 mt-16">
+              {col2.map((mentor) => (
+                <MentorCard key={mentor.name} mentor={mentor} />
+              ))}
+            </div>
+            <div className="flex flex-col gap-5 mt-8">
+              {col3.map((mentor) => (
+                <MentorCard key={mentor.name} mentor={mentor} />
+              ))}
+            </div>
+          </div>
+
+          {/* Mobile */}
+          <div className="md:hidden flex flex-col gap-5">
+            {mentors.map((mentor) => (
+              <MentorCard key={mentor.name} mentor={mentor} />
             ))}
           </div>
         </div>
