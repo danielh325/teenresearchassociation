@@ -12,11 +12,6 @@ import ScheduleFAQSection from "@/components/conference/ScheduleFAQSection";
 import WorkshopsSection from "@/components/conference/WorkshopsSection";
 import SpeakersSection from "@/components/conference/SpeakersSection";
 import ProjectSubmissionSection from "@/components/conference/ProjectSubmissionSection";
-import locationImg from "@/assets/conference/location.jpg";
-import workshopsImg from "@/assets/conference/workshops.jpg";
-import talksImg from "@/assets/conference/talks.jpg";
-import showcaseImg from "@/assets/conference/showcase.jpg";
-import submitImg from "@/assets/conference/submit.jpg";
 
 const Conference = () => {
   return (
