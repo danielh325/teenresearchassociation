@@ -1,21 +1,22 @@
 import isefLogo from "@/assets/isef-logo.png";
 import eucysLogo from "@/assets/eucys-logo.png";
+import stsLogo from "@/assets/sts-logo.png";
+import googleSfLogo from "@/assets/google-sf-logo.png";
+import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
+import mitThinkLogo from "@/assets/mit-think-logo.png";
 
 const countries = [
-  // Row 1: 5 flags
   { name: "South Korea", code: "kr" },
   { name: "United States", code: "us" },
   { name: "India", code: "in" },
   { name: "Philippines", code: "ph" },
   { name: "United Kingdom", code: "gb" },
-  // Row 2: 6 flags
   { name: "Russia", code: "ru" },
   { name: "Singapore", code: "sg" },
   { name: "Nigeria", code: "ng" },
   { name: "Vietnam", code: "vn" },
   { name: "Czech Republic", code: "cz" },
   { name: "Tunisia", code: "tn" },
-  // Row 3: 5 flags
   { name: "Canada", code: "ca" },
   { name: "Bosnia", code: "ba" },
   { name: "Turkey", code: "tr" },
@@ -25,6 +26,15 @@ const countries = [
 
 const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
+
+const competitions = [
+  { name: "Regeneron ISEF", logo: isefLogo, size: "h-16 md:h-20" },
+  { name: "EUCYS", logo: eucysLogo, size: "h-14 md:h-18" },
+  { name: "Science Talent Search", logo: stsLogo, size: "h-12 md:h-16" },
+  { name: "Google Science Fair", logo: googleSfLogo, size: "h-14 md:h-18" },
+  { name: "Science Olympiad", logo: scienceOlympiadLogo, size: "h-14 md:h-18" },
+  { name: "MIT THINK", logo: mitThinkLogo, size: "h-12 md:h-16" },
+];
 
 const GlobalReachSection = () => {
   const row1 = countries.slice(0, 5);
@@ -43,9 +53,8 @@ const GlobalReachSection = () => {
           </p>
         </div>
 
-        {/* Content: centered together */}
-        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 mb-16">
-          {/* Left text */}
+        {/* Countries + Flags */}
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 mb-20">
           <div className="text-center md:text-left flex-shrink-0">
             <div className="w-10 h-10 mb-4 grid grid-cols-2 gap-1 mx-auto md:mx-0">
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
@@ -61,72 +70,55 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          {/* Right: flag grid rows */}
           <div className="flex flex-col items-center gap-4">
-            {/* Row 1 - 5 flags, centered */}
-            <div className="flex justify-center gap-4">
-              {row1.map((country) => (
-                <div
-                  key={country.code}
-                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
-                  title={country.name}
-                >
-                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
-                </div>
-              ))}
-            </div>
-            {/* Row 2 - 6 flags, centered */}
-            <div className="flex justify-center gap-4">
-              {row2.map((country) => (
-                <div
-                  key={country.code}
-                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
-                  title={country.name}
-                >
-                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
-                </div>
-              ))}
-            </div>
-            {/* Row 3 - 5 flags, centered */}
-            <div className="flex justify-center gap-4">
-              {row3.map((country) => (
-                <div
-                  key={country.code}
-                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
-                  title={country.name}
-                >
-                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
-                </div>
-              ))}
-            </div>
+            {[row1, row2, row3].map((row, i) => (
+              <div key={i} className="flex justify-center gap-4">
+                {row.map((country) => (
+                  <div
+                    key={country.code}
+                    className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
+                    title={country.name}
+                  >
+                    <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
+                  </div>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
 
-        {/* Global Influence - two column: logos left, text right */}
-        <div className="grid md:grid-cols-2 gap-8 items-center">
-          {/* Left: Competition Logos */}
-          <div className="flex flex-col items-center gap-10">
-            <img src={isefLogo} alt="Regeneron ISEF - International Science and Engineering Fair" className="h-32 md:h-40 w-auto object-contain" />
-            <img src={eucysLogo} alt="EU Contest for Young Scientists - European Commission" className="h-20 md:h-28 w-auto object-contain" />
-          </div>
+        {/* Global Influence — aesthetic logo cluster */}
+        <div className="text-center mb-10">
+          <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+            <path d="M4 22h16" />
+            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+          </svg>
+          <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
+            Global Influence
+          </h3>
+          <p className="text-muted-foreground text-base leading-relaxed max-w-lg mx-auto mb-12">
+            Our members have participated in multiple national and international science competitions and prestigious research programs.
+          </p>
+        </div>
 
-          {/* Right: Trophy icon + text */}
-          <div>
-            <svg className="w-10 h-10 text-foreground/70 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-              <path d="M4 22h16" />
-              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
-            </svg>
-            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
-              Global Influence
-            </h3>
-            <p className="text-muted-foreground text-base leading-relaxed">
-              Our members have participated in multiple national/international science competitions including ISEF and EUCYS.
-            </p>
-          </div>
+        {/* Logo cluster grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-5 max-w-3xl mx-auto">
+          {competitions.map((comp) => (
+            <div
+              key={comp.name}
+              className="group relative bg-white/60 backdrop-blur-sm border border-black/[0.06] rounded-2xl p-6 flex items-center justify-center hover:shadow-lg hover:shadow-black/[0.06] hover:scale-[1.03] transition-all duration-300 cursor-pointer aspect-[4/3]"
+            >
+              <img
+                src={comp.logo}
+                alt={comp.name}
+                className={`${comp.size} w-auto object-contain opacity-85 group-hover:opacity-100 transition-opacity`}
+              />
+            </div>
+          ))}
         </div>
       </div>
     </section>
