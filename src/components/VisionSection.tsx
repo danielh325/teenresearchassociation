@@ -1,7 +1,8 @@
 const VisionSection = () => {
   return (
-    <section className="py-24 bg-background">
-      <div className="container mx-auto px-6">
+    <section className="py-24 glass-section relative">
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/20 to-transparent pointer-events-none" />
+      <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <p className="section-label">OUR VISION</p>
           <h2 className="section-title">Grow With Us</h2>
@@ -12,11 +13,11 @@ const VisionSection = () => {
 
         <div className="grid lg:grid-cols-3 gap-6">
           {/* Card 1 - Research Experience */}
-          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
-            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8">
+          <div className="group glass-card-strong rounded-3xl overflow-hidden hover:shadow-xl hover:shadow-primary/[0.08] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-white/30 via-white/10 to-primary/[0.08] p-8">
               <div className="relative">
                 <div className="absolute inset-0 bg-primary/10 rounded-2xl blur-2xl scale-110" />
-                <div className="relative bg-card/90 backdrop-blur-sm rounded-2xl px-8 py-5 border border-border/40 shadow-lg shadow-primary/[0.05]">
+                <div className="relative glass-card-strong rounded-2xl px-8 py-5 shadow-lg shadow-primary/[0.05]">
                   <p className="text-4xl font-bold text-primary leading-none">348h+</p>
                   <p className="text-muted-foreground text-xs mt-1 font-medium">Research Experience</p>
                 </div>
@@ -34,9 +35,9 @@ const VisionSection = () => {
           </div>
 
           {/* Card 2 - Tailored Programs */}
-          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
-            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8">
-              <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 border border-border/40 shadow-lg shadow-primary/[0.05] max-w-[220px] w-full">
+          <div className="group glass-card-strong rounded-3xl overflow-hidden hover:shadow-xl hover:shadow-primary/[0.08] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-center justify-center bg-gradient-to-br from-white/30 via-white/10 to-primary/[0.08] p-8">
+              <div className="glass-card rounded-xl p-4 shadow-lg shadow-primary/[0.05] max-w-[220px] w-full">
                 <div className="flex items-center gap-2 mb-2">
                   <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                   <p className="text-primary text-xs font-semibold">Submissions Open!</p>
@@ -57,9 +58,9 @@ const VisionSection = () => {
           </div>
 
           {/* Card 3 - Network */}
-          <div className="group bg-card rounded-3xl border border-border/60 overflow-hidden hover:shadow-xl hover:shadow-primary/[0.06] transition-all duration-500 hover:-translate-y-1">
-            <div className="h-52 flex items-end justify-center bg-gradient-to-br from-secondary via-secondary/80 to-primary/[0.06] p-8 pb-6">
-              <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 border border-border/40 shadow-lg shadow-primary/[0.05] w-full max-w-[240px]">
+          <div className="group glass-card-strong rounded-3xl overflow-hidden hover:shadow-xl hover:shadow-primary/[0.08] transition-all duration-500 hover:-translate-y-1">
+            <div className="h-52 flex items-end justify-center bg-gradient-to-br from-white/30 via-white/10 to-primary/[0.08] p-8 pb-6">
+              <div className="glass-card rounded-xl p-4 shadow-lg shadow-primary/[0.05] w-full max-w-[240px]">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-xs font-bold flex-shrink-0">
                     EH

@@ -52,7 +52,7 @@ const Journal = () => {
   const uniqueFields = ["All Fields", ...new Set(papers.map((p) => p.field))];
 
   return (
-    <div className="min-h-screen bg-secondary/30">
+    <div className="min-h-screen bg-background">
       <Navbar />
 
       {/* Hero */}
@@ -94,7 +94,7 @@ const Journal = () => {
       </section>
 
       {/* Search & Filter Bar */}
-      <section className="sticky top-[73px] z-40 bg-background/80 backdrop-blur-xl border-b border-border/60">
+      <section className="sticky top-[73px] z-40 glass-section-strong border-b border-white/40">
         <div className="container mx-auto px-6 py-4">
           <div className="flex flex-col md:flex-row gap-4 items-center">
             {/* Search */}
@@ -105,7 +105,7 @@ const Journal = () => {
                 placeholder="Search papers by title, author, keyword..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-11 pr-4 py-3 rounded-xl bg-secondary/60 border border-border/40 text-foreground text-sm placeholder:text-muted-foreground/40 focus:outline-none focus:border-primary/40 focus:ring-1 focus:ring-primary/20 transition-all"
+                className="w-full pl-11 pr-4 py-3 rounded-xl glass-input text-foreground text-sm placeholder:text-muted-foreground/40 focus:outline-none focus:border-primary/40 focus:ring-1 focus:ring-primary/20 transition-all"
               />
             </div>
 
@@ -166,7 +166,7 @@ const Journal = () => {
                 <article
                   key={paper.id}
                   onClick={() => setExpandedId(expandedId === paper.id ? null : paper.id)}
-                  className="group relative rounded-2xl bg-background border border-border/60 p-6 hover:shadow-xl hover:shadow-foreground/[0.03] hover:-translate-y-0.5 transition-all duration-400 cursor-pointer overflow-hidden"
+                  className="group relative rounded-2xl glass-card-strong p-6 hover:shadow-xl hover:shadow-primary/[0.06] hover:-translate-y-0.5 transition-all duration-400 cursor-pointer overflow-hidden"
                 >
                   {/* Ambient glow */}
                   <div className="absolute -top-10 -right-10 w-32 h-32 bg-primary/8 rounded-full blur-[60px] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

@@ -99,7 +99,7 @@ const mentors: Mentor[] = [
 
 const MentorCard = ({ mentor }: { mentor: Mentor }) => {
   return (
-    <article className="group bg-background rounded-2xl border border-border/60 p-6 hover:shadow-lg hover:shadow-foreground/[0.04] hover:-translate-y-1 transition-all duration-500">
+    <article className="group glass-card-strong rounded-2xl p-6 hover:shadow-xl hover:shadow-primary/[0.06] hover:-translate-y-1 transition-all duration-500">
       {/* Category */}
       <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground/50 font-medium mb-4">
         {mentor.category}
@@ -142,7 +142,7 @@ const ResearchOpportunities = () => {
   const col3 = mentors.filter((_, i) => i % 3 === 2);
 
   return (
-    <div className="min-h-screen bg-secondary/30">
+    <div className="min-h-screen bg-background">
       <Navbar />
 
       {/* Hero — with color */}

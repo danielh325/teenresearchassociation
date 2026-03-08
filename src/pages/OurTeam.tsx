@@ -184,10 +184,10 @@ const SocialIcon = ({ type }: { type: string }) => {
 
 const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boolean }) => {
   return (
-    <article className={`group relative rounded-2xl border p-6 pb-7 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
+    <article className={`group relative rounded-2xl p-6 pb-7 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
       accent
-        ? "bg-gradient-to-br from-primary/[0.06] to-background border-primary/20 hover:shadow-primary/10"
-        : "bg-background border-border/60 hover:shadow-foreground/[0.04]"
+        ? "glass-card-strong bg-gradient-to-br from-primary/[0.06] to-white/60 border-primary/20 hover:shadow-primary/10"
+        : "glass-card-strong hover:shadow-foreground/[0.04]"
     }`}>
       {/* Ambient glow */}
       <div className={`absolute -top-10 -right-10 w-40 h-40 rounded-full blur-[80px] transition-opacity duration-500 ${
@@ -253,7 +253,7 @@ const OurTeam = () => {
   const cd3 = countryDirectors.filter((_, i) => i % 3 === 2);
 
   return (
-    <div className="min-h-screen bg-secondary/30">
+    <div className="min-h-screen bg-background">
       <Navbar />
 
       {/* Hero */}
@@ -317,7 +317,7 @@ const OurTeam = () => {
       </section>
 
       {/* Country Directors */}
-      <section className="py-14 md:py-20 bg-background">
+      <section className="py-14 md:py-20 glass-section-strong relative">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto mb-10">
             <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
