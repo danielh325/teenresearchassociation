@@ -53,14 +53,14 @@ const HeroSection = () => {
         </div>
 
         {/* Title */}
-        <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold text-white mb-6 max-w-4xl mx-auto leading-tight drop-shadow-lg">
+        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-4xl mx-auto leading-tight">
           The Most Elite Community of
           <br />
           Teen Researchers
         </h1>
 
         {/* Description */}
-        <p className="text-white/85 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed font-medium drop-shadow-sm">
+        <p className="text-white/80 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
           Teen Research Association is a 501(c)(3) nonprofit organization and a strong community of passionate teen
           researchers. By forming a strong group of teen researchers, Teen Research Association hopes to strengthen
           teen researchers' voice in the scientific community and open more opportunities for future generations of
