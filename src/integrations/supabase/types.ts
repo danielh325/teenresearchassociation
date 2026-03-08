@@ -14,7 +14,57 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      research_papers: {
+        Row: {
+          abstract: string | null
+          authors: string[]
+          citation_count: number | null
+          created_at: string
+          doi: string | null
+          field: string
+          id: string
+          keywords: string[] | null
+          pdf_url: string | null
+          published_date: string | null
+          status: string
+          thumbnail_url: string | null
+          title: string
+          updated_at: string
+        }
+        Insert: {
+          abstract?: string | null
+          authors?: string[]
+          citation_count?: number | null
+          created_at?: string
+          doi?: string | null
+          field: string
+          id?: string
+          keywords?: string[] | null
+          pdf_url?: string | null
+          published_date?: string | null
+          status?: string
+          thumbnail_url?: string | null
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          abstract?: string | null
+          authors?: string[]
+          citation_count?: number | null
+          created_at?: string
+          doi?: string | null
+          field?: string
+          id?: string
+          keywords?: string[] | null
+          pdf_url?: string | null
+          published_date?: string | null
+          status?: string
+          thumbnail_url?: string | null
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
