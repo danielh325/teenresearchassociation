@@ -1,15 +1,18 @@
 const countries = [
+  // Row 1: 5 flags
   { name: "South Korea", code: "kr" },
   { name: "United States", code: "us" },
   { name: "India", code: "in" },
   { name: "Philippines", code: "ph" },
   { name: "United Kingdom", code: "gb" },
+  // Row 2: 6 flags
   { name: "Russia", code: "ru" },
   { name: "Singapore", code: "sg" },
   { name: "Nigeria", code: "ng" },
   { name: "Vietnam", code: "vn" },
   { name: "Czech Republic", code: "cz" },
   { name: "Tunisia", code: "tn" },
+  // Row 3: 5 flags
   { name: "Canada", code: "ca" },
   { name: "Bosnia", code: "ba" },
   { name: "Turkey", code: "tr" },
@@ -21,6 +24,10 @@ const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
 
 const GlobalReachSection = () => {
+  const row1 = countries.slice(0, 5);
+  const row2 = countries.slice(5, 11);
+  const row3 = countries.slice(11, 16);
+
   return (
     <section className="py-24 bg-secondary/50">
       <div className="container mx-auto px-6">
@@ -33,8 +40,8 @@ const GlobalReachSection = () => {
           </p>
         </div>
 
-        {/* Content Grid */}
-        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+        {/* Content: text left, flags right */}
+        <div className="grid md:grid-cols-[1fr_1.5fr] gap-12 items-center mb-16">
           {/* Left text */}
           <div>
             <div className="w-10 h-10 mb-6 grid grid-cols-2 gap-1">
@@ -46,26 +53,49 @@ const GlobalReachSection = () => {
             <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
               Members from<br />16 Countries
             </h3>
-            <p className="text-muted-foreground text-lg">
+            <p className="text-muted-foreground text-lg leading-relaxed">
               Our organization spans 16 countries, and we are still growing every day
             </p>
           </div>
 
-          {/* Flag circles grid */}
-          <div className="flex flex-wrap justify-center gap-3 md:gap-4">
-            {countries.map((country) => (
-              <div
-                key={country.code}
-                className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full overflow-hidden shadow-md shadow-black/[0.06] border-2 border-white hover:scale-110 transition-transform cursor-pointer"
-                title={country.name}
-              >
-                <img
-                  src={flagUrl(country.code)}
-                  alt={country.name}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            ))}
+          {/* Right: flag grid rows */}
+          <div className="flex flex-col items-center gap-4">
+            {/* Row 1 - 5 flags, centered */}
+            <div className="flex justify-center gap-4">
+              {row1.map((country) => (
+                <div
+                  key={country.code}
+                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
+                  title={country.name}
+                >
+                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
+                </div>
+              ))}
+            </div>
+            {/* Row 2 - 6 flags, centered */}
+            <div className="flex justify-center gap-4">
+              {row2.map((country) => (
+                <div
+                  key={country.code}
+                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
+                  title={country.name}
+                >
+                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
+                </div>
+              ))}
+            </div>
+            {/* Row 3 - 5 flags, centered */}
+            <div className="flex justify-center gap-4">
+              {row3.map((country) => (
+                <div
+                  key={country.code}
+                  className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full overflow-hidden shadow-md shadow-black/[0.08] border-2 border-white hover:scale-110 transition-transform cursor-pointer flex-shrink-0"
+                  title={country.name}
+                >
+                  <img src={flagUrl(country.code)} alt={country.name} className="w-full h-full object-cover" />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 
