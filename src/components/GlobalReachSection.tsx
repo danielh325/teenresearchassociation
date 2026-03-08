@@ -76,10 +76,10 @@ const GlobalReachSection = () => {
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
               <div className="w-4 h-4 rounded-sm border-2 border-foreground/80" />
             </div>
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-3">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-3">
               Members from<br />16 Countries
             </h3>
-            <p className="text-muted-foreground text-sm sm:text-base leading-relaxed max-w-xs mx-auto md:mx-0">
+            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed max-w-sm mx-auto md:mx-0">
               Our organization spans 16 countries, and we are still growing every day
             </p>
           </div>
