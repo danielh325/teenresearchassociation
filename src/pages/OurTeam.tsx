@@ -257,7 +257,7 @@ const OurTeam = () => {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative pt-40 pb-32 bg-foreground overflow-hidden">
+      <section className="relative pt-40 pb-20 bg-foreground overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/15 rounded-full blur-[140px]" />
         <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-primary/8 rounded-full blur-[120px]" />
 
@@ -290,9 +290,9 @@ const OurTeam = () => {
       </section>
 
       {/* Chief Officers */}
-      <section id="officers" className="py-24 md:py-32">
+      <section id="officers" className="py-14 md:py-20">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto mb-20">
+          <div className="max-w-4xl mx-auto mb-10">
             <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Leadership
             </p>
@@ -317,9 +317,9 @@ const OurTeam = () => {
       </section>
 
       {/* Country Directors */}
-      <section className="py-24 md:py-32 bg-background">
+      <section className="py-14 md:py-20 bg-background">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto mb-20">
+          <div className="max-w-4xl mx-auto mb-10">
             <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Global Presence
             </p>
