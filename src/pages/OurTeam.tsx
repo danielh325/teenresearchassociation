@@ -302,17 +302,10 @@ const OurTeam = () => {
             <div className="w-12 h-0.5 bg-primary/40 mt-4" />
           </div>
 
-          <div className="hidden md:grid grid-cols-2 gap-5 items-start max-w-3xl mx-auto">
-            <div className="flex flex-col gap-5">
-              {co1.map((m, i) => (
-                <TeamCard key={m.name} member={m} accent={i === 0} />
-              ))}
-            </div>
-            <div className="flex flex-col gap-5 mt-14">
-              {co2.map((m, i) => (
-                <TeamCard key={m.name} member={m} accent={i === 1} />
-              ))}
-            </div>
+          <div className="hidden md:grid grid-cols-4 gap-5 items-start max-w-6xl mx-auto">
+            {chiefOfficers.map((m, i) => (
+              <TeamCard key={m.name} member={m} accent={i === 0 || i === 3} />
+            ))}
           </div>
 
           <div className="md:hidden flex flex-col gap-5">
