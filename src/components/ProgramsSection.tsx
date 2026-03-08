@@ -2,19 +2,39 @@ import { ArrowRight } from "lucide-react";
 
 const programs = [
   {
-    title: "Research\nOpportunities",
+    title: "Research Opportunities",
     image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80",
     href: "#",
+    bullets: [
+      "Apply to work with professors from all around the world",
+      "Increase research experience and join our research conference",
+      "Work towards your dream",
+      "Work on-site or virtually",
+      "Take advantage of our program!",
+    ],
   },
   {
-    title: "Research\nConference",
+    title: "Teen Research Conference",
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
     href: "#",
+    description:
+      "We are working on partnering with numerous universities to hold annual research conferences. The showcased research projects would be live-streamed and uploaded on the university YouTube channel. Meet new people, create new teams, showcase your projects, share ideas, and have fun!",
   },
   {
-    title: "Research\nScholarships",
+    title: "Research Scholarships",
     image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80",
     href: "#",
+    bullets: [
+      "100% Merit-based",
+      "Special Awards (Internships, Services, etc)",
+      "Judged by Successful Students & Experts",
+      "Race, gender, nationality not taken into consideration",
+      "Can apply for multiple scholarships",
+    ],
+    extra: {
+      label: "Eligibility Requirements:",
+      items: ["High School Students", "Middle School Students"],
+    },
   },
 ];
 
@@ -35,24 +55,75 @@ const ProgramsSection = () => {
             <a
               key={index}
               href={program.href}
-              className="group block"
+              className="group block relative"
             >
-              {/* Image */}
-              <div className="aspect-[4/5] rounded-2xl overflow-hidden mb-6 shadow-lg shadow-black/[0.06]">
-                <img
-                  src={program.image}
-                  alt={program.title.replace("\n", " ")}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
+              {/* Card container */}
+              <div className="relative rounded-3xl overflow-hidden shadow-lg shadow-black/[0.06] border border-black/[0.04]">
+                {/* Image */}
+                <div className="aspect-[3/4] relative overflow-hidden">
+                  <img
+                    src={program.image}
+                    alt={program.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  {/* Default state: title at bottom */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent transition-opacity duration-500 group-hover:opacity-0" />
+                  <div className="absolute bottom-0 left-0 right-0 p-6 transition-all duration-500 group-hover:opacity-0 group-hover:translate-y-4">
+                    <div className="flex items-end justify-between">
+                      <h3 className="text-2xl font-bold text-white leading-tight">
+                        {program.title}
+                      </h3>
+                      <div className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center flex-shrink-0">
+                        <ArrowRight className="w-5 h-5 text-white" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
 
-              {/* Title + Arrow */}
-              <div className="flex items-end justify-between">
-                <h3 className="text-2xl md:text-3xl font-bold text-foreground leading-tight whitespace-pre-line">
-                  {program.title}
-                </h3>
-                <div className="w-10 h-10 rounded-full bg-foreground flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
-                  <ArrowRight className="w-5 h-5 text-background" />
+                {/* Hover overlay: glass panel slides up */}
+                <div className="absolute inset-0 flex flex-col justify-end translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out">
+                  {/* Frosted glass background */}
+                  <div className="bg-white/80 backdrop-blur-2xl border-t border-white/50 p-6 pt-8 rounded-t-3xl max-h-[75%] overflow-y-auto">
+                    <h3 className="text-xl font-bold text-foreground mb-4 uppercase tracking-wide">
+                      {program.title}
+                    </h3>
+
+                    {program.bullets && (
+                      <ul className="space-y-2.5 mb-5">
+                        {program.bullets.map((bullet, i) => (
+                          <li key={i} className="flex items-start gap-2.5 text-foreground/80 text-sm leading-relaxed">
+                            <span className="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 flex-shrink-0" />
+                            {bullet}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+
+                    {program.description && (
+                      <p className="text-foreground/70 text-sm leading-relaxed mb-5">
+                        {program.description}
+                      </p>
+                    )}
+
+                    {program.extra && (
+                      <div className="mb-5">
+                        <p className="text-foreground font-semibold text-sm mb-1.5">{program.extra.label}</p>
+                        <ul className="space-y-1.5">
+                          {program.extra.items.map((item, i) => (
+                            <li key={i} className="flex items-start gap-2.5 text-foreground/80 text-sm">
+                              <span className="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 flex-shrink-0" />
+                              {item}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    <div className="inline-flex items-center gap-2 bg-foreground text-background px-5 py-2.5 rounded-full text-sm font-medium group-hover:shadow-lg transition-shadow">
+                      Learn More
+                      <ArrowRight className="w-4 h-4" />
+                    </div>
+                  </div>
                 </div>
               </div>
             </a>
