@@ -29,10 +29,10 @@ const chiefOfficers: TeamMember[] = [
     name: "Eunchan Hwang",
     role: "Chief Operating Officer",
     bullets: [
-      "Independently researching on Neuroscience × Machine Learning topics",
-      "CRO of Youth Mentorship Project",
-      "Project Empower Director of Youth Research Initiative",
-      "Developed multiple school programs with probe data of 1000+ students at TERRA Environmental Research Institute",
+      "Researcher at Stanford SCi3 — CT/PET Segmentation & BiRAT Project",
+      "ML Researcher at Yee Collins Research Group (YCRG)",
+      "Visiting Assistant Researcher at Armauer Hansen Research Institute, Ethiopia",
+      "Wolfram Summer Research Fellow — Prosthetic hand kinematics under Dr. Stephen Wolfram",
     ],
   },
   {
