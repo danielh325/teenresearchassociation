@@ -309,8 +309,8 @@ const OurTeam = () => {
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-14">
-              {co2.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {co2.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 1} />
               ))}
             </div>
           </div>
