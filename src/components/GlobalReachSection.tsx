@@ -1,10 +1,3 @@
-import isefLogo from "@/assets/isef-logo.png";
-import eucysLogo from "@/assets/eucys-logo.png";
-import stsLogo from "@/assets/sts-logo.png";
-import googleSfLogo from "@/assets/google-sf-logo.png";
-import scienceOlympiadLogo from "@/assets/science-olympiad-logo.png";
-import mitThinkLogo from "@/assets/mit-think-logo.png";
-
 const countries = [
   { name: "South Korea", code: "kr" },
   { name: "United States", code: "us" },
@@ -28,12 +21,12 @@ const flagUrl = (code: string) =>
   `https://flagcdn.com/w160/${code}.png`;
 
 const competitions = [
-  { name: "Regeneron ISEF", logo: isefLogo, size: "h-16 md:h-20" },
-  { name: "EUCYS", logo: eucysLogo, size: "h-14 md:h-18" },
-  { name: "Science Talent Search", logo: stsLogo, size: "h-12 md:h-16" },
-  { name: "Google Science Fair", logo: googleSfLogo, size: "h-14 md:h-18" },
-  { name: "Science Olympiad", logo: scienceOlympiadLogo, size: "h-14 md:h-18" },
-  { name: "MIT THINK", logo: mitThinkLogo, size: "h-12 md:h-16" },
+  { name: "Regeneron ISEF", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/6/6c/International_Science_and_Engineering_Fair_Logo.svg/1200px-International_Science_and_Engineering_Fair_Logo.svg.png", width: "w-28 md:w-36" },
+  { name: "EUCYS", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/EUCYS_logo.svg/1200px-EUCYS_logo.svg.png", width: "w-20 md:w-24" },
+  { name: "Regeneron STS", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Regeneron_logo.svg/2560px-Regeneron_logo.svg.png", width: "w-28 md:w-36" },
+  { name: "Google Science Fair", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png", width: "w-24 md:w-28" },
+  { name: "Science Olympiad", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/d/de/Science_Olympiad_Logo.svg/1200px-Science_Olympiad_Logo.svg.png", width: "w-20 md:w-24" },
+  { name: "MIT", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/MIT_logo.svg/2560px-MIT_logo.svg.png", width: "w-20 md:w-24" },
 ];
 
 const GlobalReachSection = () => {
@@ -87,7 +80,7 @@ const GlobalReachSection = () => {
           </div>
         </div>
 
-        {/* Global Influence — aesthetic logo cluster */}
+        {/* Global Influence */}
         <div className="text-center mb-10">
           <svg className="w-10 h-10 text-foreground/70 mb-4 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
@@ -100,22 +93,23 @@ const GlobalReachSection = () => {
           <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
             Global Influence
           </h3>
-          <p className="text-muted-foreground text-base leading-relaxed max-w-lg mx-auto mb-12">
+          <p className="text-muted-foreground text-base leading-relaxed max-w-lg mx-auto mb-14">
             Our members have participated in multiple national and international science competitions and prestigious research programs.
           </p>
         </div>
 
-        {/* Logo cluster grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-5 max-w-3xl mx-auto">
+        {/* Borderless logo cluster */}
+        <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8 md:gap-x-14 md:gap-y-10 max-w-3xl mx-auto">
           {competitions.map((comp) => (
             <div
               key={comp.name}
-              className="group relative bg-white/60 backdrop-blur-sm border border-black/[0.06] rounded-2xl p-6 flex items-center justify-center hover:shadow-lg hover:shadow-black/[0.06] hover:scale-[1.03] transition-all duration-300 cursor-pointer aspect-[4/3]"
+              className="flex items-center justify-center hover:scale-110 transition-transform duration-300 cursor-pointer"
+              title={comp.name}
             >
               <img
                 src={comp.logo}
                 alt={comp.name}
-                className={`${comp.size} w-auto object-contain opacity-85 group-hover:opacity-100 transition-opacity`}
+                className={`${comp.width} h-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0`}
               />
             </div>
           ))}
