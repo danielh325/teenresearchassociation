@@ -6,10 +6,10 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 220 14% 96%;
     --foreground: 220 20% 10%;
 
-    --card: 210 20% 98%;
+    --card: 0 0% 100%;
     --card-foreground: 220 20% 10%;
 
     --popover: 0 0% 100%;
@@ -152,13 +152,33 @@
     @apply w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground hover:bg-primary/90 transition-colors cursor-pointer;
   }
 
-  /* Apple-style glass card */
+  /* Glass cards & surfaces */
   .glass-card {
-    @apply bg-white/60 backdrop-blur-xl border border-white/50 shadow-lg shadow-black/[0.03];
+    @apply bg-white/60 backdrop-blur-xl border border-white/60 shadow-lg shadow-black/[0.04];
+  }
+
+  .glass-card-strong {
+    @apply bg-white/70 backdrop-blur-2xl border border-white/70 shadow-xl shadow-black/[0.05];
+  }
+
+  .glass-section {
+    @apply bg-white/40 backdrop-blur-xl;
+  }
+
+  .glass-section-strong {
+    @apply bg-white/50 backdrop-blur-2xl;
   }
 
   .glass-nav {
     @apply bg-white/70 backdrop-blur-2xl border-b border-black/[0.06] shadow-sm;
+  }
+
+  .glass-input {
+    @apply bg-white/50 backdrop-blur-lg border border-white/60;
+  }
+
+  .glass-badge {
+    @apply bg-white/50 backdrop-blur-md border border-white/40;
   }
 }
 
