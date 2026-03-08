@@ -1,5 +1,5 @@
 import { Linkedin, Instagram, Mail } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.png";
+import logoNav from "@/assets/logo-nav.png";
 
 const Footer = () => {
   return (
@@ -7,11 +7,8 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-3 gap-12">
           <div>
-            <div className="flex items-center gap-2.5 mb-4">
-              <img src={logoIcon} alt="Logo" className="h-9 w-9" />
-              <span className="text-foreground font-semibold text-sm">
-                TEEN RESEARCH ASSOCIATION
-              </span>
+            <div className="mb-4">
+              <img src={logoNav} alt="Teen Research Association" className="h-12" />
             </div>
             <p className="text-muted-foreground text-sm">
               Teen Research Association is a 501(c)(3) tax-exempt nonprofit organization.
