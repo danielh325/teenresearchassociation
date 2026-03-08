@@ -169,71 +169,61 @@ const countryDirectors: TeamMember[] = [
 
 const SocialIcon = ({ type }: { type: string }) => {
   switch (type) {
-    case "linkedin":
-      return <Linkedin className="w-3.5 h-3.5" />;
-    case "github":
-      return <Github className="w-3.5 h-3.5" />;
-    case "mail":
-      return <Mail className="w-3.5 h-3.5" />;
-    case "instagram":
-      return <Instagram className="w-3.5 h-3.5" />;
-    default:
-      return null;
+    case "linkedin": return <Linkedin className="w-3.5 h-3.5" />;
+    case "github": return <Github className="w-3.5 h-3.5" />;
+    case "mail": return <Mail className="w-3.5 h-3.5" />;
+    case "instagram": return <Instagram className="w-3.5 h-3.5" />;
+    default: return null;
   }
 };
 
 const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boolean }) => {
   return (
-    <article className={`group relative rounded-2xl p-6 pb-7 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
+    <article className={`group relative rounded-2xl p-5 sm:p-6 pb-6 sm:pb-7 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
       accent
         ? "glass-card-strong bg-gradient-to-br from-primary/[0.06] to-white/60 border-primary/20 hover:shadow-primary/10"
         : "glass-card-strong hover:shadow-foreground/[0.04]"
     }`}>
-      {/* Ambient glow */}
       <div className={`absolute -top-10 -right-10 w-40 h-40 rounded-full blur-[80px] transition-opacity duration-500 ${
         accent ? "bg-primary/15 opacity-100" : "bg-primary/10 opacity-0 group-hover:opacity-60"
       }`} />
 
-      {/* Photo */}
-      <div className={`w-24 h-24 rounded-2xl overflow-hidden mb-5 ring-2 transition-all duration-300 ${
+      <div className={`w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden mb-4 sm:mb-5 ring-2 transition-all duration-300 ${
         accent ? "ring-primary/30 group-hover:ring-primary/50" : "ring-border/40 group-hover:ring-primary/30"
       }`}>
         <img
           src={member.image}
           alt={member.name}
           className="w-full h-full object-cover object-top"
+          loading="lazy"
         />
       </div>
 
-      {/* Name & Role */}
-      <h3 className="text-base lg:text-xl font-semibold text-foreground leading-tight tracking-tight group-hover:text-primary transition-colors duration-300">
+      <h3 className="text-sm sm:text-base lg:text-xl font-semibold text-foreground leading-tight tracking-tight group-hover:text-primary transition-colors duration-300">
         {member.name}
       </h3>
-      <p className={`text-sm lg:text-[14px] mt-1 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
+      <p className={`text-xs sm:text-sm lg:text-[14px] mt-1 mb-4 sm:mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
         {member.role}
       </p>
 
-      {/* Divider */}
-      <div className={`w-8 h-[2px] mb-4 transition-all duration-300 group-hover:w-12 ${accent ? "bg-primary/40" : "bg-border group-hover:bg-primary/30"}`} />
+      <div className={`w-8 h-[2px] mb-3 sm:mb-4 transition-all duration-300 group-hover:w-12 ${accent ? "bg-primary/40" : "bg-border group-hover:bg-primary/30"}`} />
 
-      {/* Bullets */}
-      <ul className="space-y-2.5 mb-5">
+      <ul className="space-y-2 sm:space-y-2.5 mb-4 sm:mb-5">
         {member.bullets.map((bullet, i) => (
-          <li key={i} className="text-[13px] lg:text-sm text-muted-foreground/70 leading-relaxed flex gap-2.5">
-            <span className="text-primary/50 mt-[3px] flex-shrink-0 text-[8px]">●</span>
+          <li key={i} className="text-[11px] sm:text-[13px] lg:text-sm text-muted-foreground/70 leading-relaxed flex gap-2 sm:gap-2.5">
+            <span className="text-primary/50 mt-[3px] flex-shrink-0 text-[7px] sm:text-[8px]">●</span>
             <span>{bullet}</span>
           </li>
         ))}
       </ul>
 
-      {/* Socials */}
       {member.socials && member.socials.length > 0 && (
-        <div className="flex gap-2 pt-2">
+        <div className="flex gap-2 pt-1 sm:pt-2">
           {member.socials.map((social, i) => (
             <a
               key={i}
               href={social.url}
-              className="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-muted-foreground/50 hover:text-primary hover:bg-primary/10 transition-colors"
+              className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-secondary flex items-center justify-center text-muted-foreground/50 hover:text-primary hover:bg-primary/10 transition-colors"
             >
               <SocialIcon type={social.type} />
             </a>
@@ -245,9 +235,6 @@ const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boo
 };
 
 const OurTeam = () => {
-  const co1 = chiefOfficers.filter((_, i) => i % 2 === 0);
-  const co2 = chiefOfficers.filter((_, i) => i % 2 === 1);
-
   const cd1 = countryDirectors.filter((_, i) => i % 3 === 0);
   const cd2 = countryDirectors.filter((_, i) => i % 3 === 1);
   const cd3 = countryDirectors.filter((_, i) => i % 3 === 2);
@@ -257,31 +244,31 @@ const OurTeam = () => {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative pt-40 pb-20 bg-foreground overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/15 rounded-full blur-[140px]" />
-        <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-primary/8 rounded-full blur-[120px]" />
+      <section className="relative pt-28 sm:pt-40 pb-14 sm:pb-20 bg-foreground overflow-hidden">
+        <div className="absolute top-0 right-0 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-primary/15 rounded-full blur-[100px] sm:blur-[140px]" />
+        <div className="absolute bottom-0 left-1/4 w-[200px] sm:w-[400px] h-[200px] sm:h-[400px] bg-primary/8 rounded-full blur-[80px] sm:blur-[120px]" />
 
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.05] backdrop-blur-sm mb-10">
-            <span className="text-[11px] uppercase tracking-[0.25em] text-white/50 font-medium">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.05] backdrop-blur-sm mb-6 sm:mb-10">
+            <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-white/50 font-medium">
               Our Team
             </span>
           </div>
 
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight max-w-4xl">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight max-w-4xl">
             The team that makes
             <br />
             everything{" "}
             <span className="text-primary">possible.</span>
           </h1>
 
-          <p className="text-white/40 text-lg mt-8 max-w-lg leading-relaxed">
+          <p className="text-white/40 text-base sm:text-lg mt-6 sm:mt-8 max-w-lg leading-relaxed">
             A global collective of young researchers, builders, and leaders united by a shared mission.
           </p>
 
           <a
             href="#officers"
-            className="inline-flex items-center gap-2 mt-10 px-7 py-3 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/25"
+            className="inline-flex items-center gap-2 mt-8 sm:mt-10 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-primary text-primary-foreground text-xs sm:text-sm font-semibold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/25"
           >
             Meet the team
             <ArrowRight className="w-3.5 h-3.5" />
@@ -290,25 +277,25 @@ const OurTeam = () => {
       </section>
 
       {/* Chief Officers */}
-      <section id="officers" className="py-14 md:py-20">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto mb-10">
+      <section id="officers" className="py-10 sm:py-14 md:py-20">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="max-w-4xl mx-auto mb-8 sm:mb-10">
             <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Leadership
             </p>
-            <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
               Chief Officers
             </h2>
             <div className="w-12 h-0.5 bg-primary/40 mt-4" />
           </div>
 
-          <div className="hidden md:grid grid-cols-4 gap-5 items-start max-w-6xl mx-auto">
+          <div className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 items-start max-w-6xl mx-auto">
             {chiefOfficers.map((m, i) => (
               <TeamCard key={m.name} member={m} accent={i === 0 || i === 3} />
             ))}
           </div>
 
-          <div className="md:hidden flex flex-col gap-5">
+          <div className="sm:hidden flex flex-col gap-4">
             {chiefOfficers.map((m, i) => (
               <TeamCard key={m.name} member={m} accent={i === 0} />
             ))}
@@ -317,13 +304,13 @@ const OurTeam = () => {
       </section>
 
       {/* Country Directors */}
-      <section className="py-14 md:py-20 glass-section-strong relative">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto mb-10">
+      <section className="py-10 sm:py-14 md:py-20 glass-section-strong relative">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="max-w-4xl mx-auto mb-8 sm:mb-10">
             <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Global Presence
             </p>
-            <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
               Country Directors
             </h2>
             <div className="w-12 h-0.5 bg-primary/40 mt-4" />
@@ -347,7 +334,7 @@ const OurTeam = () => {
             </div>
           </div>
 
-          <div className="md:hidden flex flex-col gap-5">
+          <div className="md:hidden grid sm:grid-cols-2 gap-4 sm:gap-5">
             {countryDirectors.map((m) => (
               <TeamCard key={m.name} member={m} />
             ))}

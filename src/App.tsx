@@ -3,14 +3,22 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense } from "react";
 import Index from "./pages/Index";
-import ResearchOpportunities from "./pages/ResearchOpportunities";
-import OurTeam from "./pages/OurTeam";
-import Conference from "./pages/Conference";
-import Journal from "./pages/Journal";
-import NotFound from "./pages/NotFound";
+
+const ResearchOpportunities = lazy(() => import("./pages/ResearchOpportunities"));
+const OurTeam = lazy(() => import("./pages/OurTeam"));
+const Conference = lazy(() => import("./pages/Conference"));
+const Journal = lazy(() => import("./pages/Journal"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
+
+const PageLoader = () => (
+  <div className="min-h-screen flex items-center justify-center bg-background">
+    <div className="w-8 h-8 border-2 border-primary border-t-transparent rounded-full animate-spin" />
+  </div>
+);
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
@@ -18,15 +26,17 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/research-opportunities" element={<ResearchOpportunities />} />
-          <Route path="/our-team" element={<OurTeam />} />
-          <Route path="/conference" element={<Conference />} />
-          <Route path="/journal" element={<Journal />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+        <Suspense fallback={<PageLoader />}>
+          <Routes>
+            <Route path="/" element={<Index />} />
+            <Route path="/research-opportunities" element={<ResearchOpportunities />} />
+            <Route path="/our-team" element={<OurTeam />} />
+            <Route path="/conference" element={<Conference />} />
+            <Route path="/journal" element={<Journal />} />
+            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
