@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "./ui/button";
-import logo from "@/assets/logo-horizontal.png";
+import logoIcon from "@/assets/logo-icon.png";
 
 const Navbar = () => {
   const navLinks = [
@@ -13,10 +13,14 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 glass-nav">
-      <div className="container mx-auto px-6 py-4">
+      <div className="container mx-auto px-6 py-3">
         <div className="flex items-center justify-between">
-          <a href="/" className="flex items-center">
-            <img src={logo} alt="Teen Research Association" className="h-10 md:h-12" />
+          <a href="/" className="flex items-center gap-2.5">
+            <img src={logoIcon} alt="Logo" className="h-9 w-9" />
+            <div className="hidden md:block">
+              <span className="text-foreground font-semibold text-sm leading-tight block">TEEN RESEARCH ASSOCIATION</span>
+              <span className="text-muted-foreground text-[10px] tracking-wider">SINCE 2023</span>
+            </div>
           </a>
 
           <div className="hidden lg:flex items-center gap-8">
@@ -27,9 +31,9 @@ const Navbar = () => {
             ))}
           </div>
 
-          <Button className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-6">
+          <Button className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-6 h-10 text-sm font-medium">
             Contact
-            <ArrowUpRight className="w-4 h-4 ml-2" />
+            <ArrowUpRight className="w-4 h-4 ml-1.5" />
           </Button>
         </div>
       </div>

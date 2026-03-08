@@ -11,21 +11,19 @@ const partners = [
 
 const PartnersSection = () => {
   return (
-    <section className="py-24 bg-card">
+    <section className="py-24 bg-secondary/50">
       <div className="container mx-auto px-6">
-        {/* Section Header */}
         <div className="text-center mb-16">
           <p className="section-label">OUR PARTNERS</p>
           <h2 className="section-title">Partnered Nonprofit Organizations</h2>
         </div>
 
-        {/* Partner Logos */}
         <div className="flex flex-wrap justify-center gap-6 md:gap-8">
           {partners.map((partner, index) => (
             <a
               key={index}
               href="#"
-              className="partner-logo"
+              className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/70 backdrop-blur-sm border border-black/[0.04] shadow-md shadow-black/[0.03] flex items-center justify-center overflow-hidden hover:scale-110 transition-transform duration-300"
               title={partner.name}
             >
               <span className="text-foreground font-bold text-sm">{partner.initials}</span>
