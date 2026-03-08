@@ -102,16 +102,23 @@ const GlobalReachSection = () => {
         {/* Global Influence - two column: logos left, text right */}
         <div className="grid md:grid-cols-2 gap-8 items-center">
           {/* Left: Competition Logos */}
-          <div className="flex flex-col items-center gap-6">
+          <div className="flex flex-col items-center gap-8">
             <img
-              src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Regeneron_ISEF_logo.svg/1200px-Regeneron_ISEF_logo.svg.png"
+              src="https://sciencetalent.org/wp-content/uploads/2024/01/ISEF-Logo.png"
               alt="Regeneron ISEF"
               className="h-28 md:h-36 object-contain"
             />
             <img
-              src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/EUCYS_logo.svg/1200px-EUCYS_logo.svg.png"
+              src="https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9e5f744&appId=PPGMS"
               alt="EU Contest for Young Scientists"
               className="h-20 md:h-24 object-contain"
+              onError={(e) => {
+                e.currentTarget.style.display = 'none';
+                const fallback = document.createElement('div');
+                fallback.className = 'text-center';
+                fallback.innerHTML = '<p class="text-2xl font-bold text-primary">EUCYS</p><p class="text-sm text-muted-foreground">EU Contest for Young Scientists</p>';
+                e.currentTarget.parentNode?.appendChild(fallback);
+              }}
             />
           </div>
 

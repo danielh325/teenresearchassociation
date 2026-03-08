@@ -1,5 +1,5 @@
 import { Linkedin, Instagram, Mail } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.png";
+import logoNav from "@/assets/logo-nav.png";
 
 const Footer = () => {
   return (
