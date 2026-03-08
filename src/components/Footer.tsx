@@ -12,7 +12,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="mb-5">
-              <img src={logoNav} alt="Teen Research Association" className="h-12 brightness-0 invert opacity-70" />
+              <img src={logoNav} alt="Teen Research Association" className="h-12" />
             </div>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs">
               Teen Research Association is a 501(c)(3) tax-exempt nonprofit organization.
