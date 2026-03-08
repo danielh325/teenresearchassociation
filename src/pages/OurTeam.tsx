@@ -3,9 +3,23 @@ import Footer from "@/components/Footer";
 import CTASection from "@/components/CTASection";
 import { ArrowRight, Linkedin, Github, Mail, Instagram } from "lucide-react";
 
+import hanseoImg from "@/assets/team/hanseo-kim.png";
+import eunchanImg from "@/assets/team/eunchan-hwang.png";
+import kirubelImg from "@/assets/team/kirubel-endale.png";
+import eyosiyasImg from "@/assets/team/eyosiyas-esuendale.png";
+import cindyImg from "@/assets/team/cindy-wang.png";
+import ilyaImg from "@/assets/team/ilya-sinkin.png";
+import joannaImg from "@/assets/team/joanna-calimag.png";
+import anwitaImg from "@/assets/team/anwita-agarwal.png";
+import joshuaImg from "@/assets/team/joshua-obayomi.png";
+import bleddynImg from "@/assets/team/bleddyn-mottershead.png";
+import ishaImg from "@/assets/team/isha-goyal.png";
+import saraImg from "@/assets/team/sara-smajic.png";
+
 interface TeamMember {
   name: string;
   role: string;
+  image: string;
   bullets: string[];
   socials?: { type: "linkedin" | "github" | "mail" | "instagram"; url: string }[];
 }
@@ -14,6 +28,7 @@ const chiefOfficers: TeamMember[] = [
   {
     name: "Hanseo Kim",
     role: "Founder & Board Member",
+    image: hanseoImg,
     bullets: [
       "Materials Science @ Northwestern",
       "Korea Minister of Trade, Industry and Energy Award",
@@ -28,6 +43,7 @@ const chiefOfficers: TeamMember[] = [
   {
     name: "Eunchan Hwang",
     role: "Chief Operating Officer",
+    image: eunchanImg,
     bullets: [
       "Researcher at Stanford SCi3 — CT/PET Segmentation & BiRAT Project",
       "ML Researcher at Yee Collins Research Group (YCRG)",
@@ -38,6 +54,7 @@ const chiefOfficers: TeamMember[] = [
   {
     name: "Kirubel Endale",
     role: "Chief Research Officer",
+    image: kirubelImg,
     bullets: [
       "Researching the most effective mechanisms to prevent, detect, and respond to artificial pandemics",
       "Scholarship student at International Community School of Addis Ababa",
@@ -46,6 +63,7 @@ const chiefOfficers: TeamMember[] = [
   {
     name: "Eyosiyas Esuendale",
     role: "Chief Executive Officer",
+    image: eyosiyasImg,
     bullets: [
       "Scholarship student at International Community School of Addis Ababa",
       "Researching the most effective mechanisms to prevent, detect, and respond to artificial pandemics",
@@ -58,6 +76,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Cindy Wang",
     role: "Director of the United States 🇺🇸",
+    image: cindyImg,
     bullets: [
       "Researcher at University of Central Missouri",
       "3-time AIME Qualifier",
@@ -68,6 +87,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Ilya Sinkin",
     role: "Director of Russia 🇷🇺",
+    image: ilyaImg,
     bullets: [
       "Researcher in Moscow State University",
       "Research on autistic people's social behavior by modeling it on rats",
@@ -79,6 +99,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Joanna Calimag",
     role: "Director of the Philippines 🇵🇭",
+    image: joannaImg,
     bullets: [
       "EmpowerSTEM Researcher",
       "Conducted a research paper in natural sciences (biology) and social development",
@@ -89,6 +110,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Anwita Agarwal",
     role: "Director of India 🇮🇳",
+    image: anwitaImg,
     bullets: [
       "Researched the Transformative Impact of Early Exposure to Education in Male Dominated Fields",
       "Recipient of the National Achievers Award 'Best Social Worker'",
@@ -99,6 +121,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Joshua Obayomi",
     role: "Director of Nigeria 🇳🇬",
+    image: joshuaImg,
     bullets: [
       "Researching clean cooking solutions and the various components that lead to effective implementation",
       "Developed several programs with coding in multiple languages",
@@ -111,6 +134,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Bleddyn Mottershead",
     role: "Director of United Kingdom 🇬🇧",
+    image: bleddynImg,
     bullets: [
       "Researched methods to improve efficiency of Titanium Dioxide dye-sensitized solar cells",
       "First Prize in International Instructables Student Competition",
@@ -121,6 +145,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Isha Goyal",
     role: "Director of Canada 🇨🇦",
+    image: ishaImg,
     bullets: [
       "CWSF '22 Finalist & Silver Medallion",
       "Research presented at Symbio 5.0 Symposium",
@@ -131,6 +156,7 @@ const countryDirectors: TeamMember[] = [
   {
     name: "Sara Smajić",
     role: "Director of Bosnia 🇧🇦",
+    image: saraImg,
     bullets: [
       "Bronze medalist at European Girls Mathematical Olympiad 2022",
       "Gold medalist at Iranian Combinatorial Olympiad 2022",
@@ -156,28 +182,40 @@ const SocialIcon = ({ type }: { type: string }) => {
   }
 };
 
-const TeamCard = ({ member }: { member: TeamMember }) => {
+const TeamCard = ({ member, accent = false }: { member: TeamMember; accent?: boolean }) => {
   return (
-    <article className="group bg-background rounded-2xl border border-border/60 p-6 hover:shadow-lg hover:shadow-foreground/[0.04] hover:-translate-y-1 transition-all duration-500">
-      {/* Initials avatar */}
-      <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center text-foreground/60 text-lg font-semibold mb-5">
-        {member.name
-          .split(" ")
-          .map((n) => n[0])
-          .join("")}
+    <article className={`group relative rounded-2xl border p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-500 overflow-hidden ${
+      accent
+        ? "bg-primary/[0.04] border-primary/20 hover:shadow-primary/10"
+        : "bg-background border-border/60 hover:shadow-foreground/[0.04]"
+    }`}>
+      {/* Subtle accent gradient on hover */}
+      {accent && (
+        <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-[60px] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+      )}
+
+      {/* Photo */}
+      <div className="w-16 h-16 rounded-2xl overflow-hidden mb-5 ring-2 ring-border/40 group-hover:ring-primary/30 transition-all duration-300">
+        <img
+          src={member.image}
+          alt={member.name}
+          className="w-full h-full object-cover object-top"
+        />
       </div>
 
       {/* Name & Role */}
       <h3 className="text-lg font-semibold text-foreground leading-tight tracking-tight">
         {member.name}
       </h3>
-      <p className="text-[13px] text-muted-foreground mt-0.5 mb-5">{member.role}</p>
+      <p className={`text-[13px] mt-0.5 mb-5 font-medium ${accent ? "text-primary" : "text-muted-foreground"}`}>
+        {member.role}
+      </p>
 
       {/* Bullets */}
       <ul className="space-y-2 mb-5">
         {member.bullets.map((bullet, i) => (
-          <li key={i} className="text-[12px] text-muted-foreground/60 leading-relaxed flex gap-2">
-            <span className="text-muted-foreground/30 mt-[2px] flex-shrink-0">·</span>
+          <li key={i} className="text-[12px] text-muted-foreground/70 leading-relaxed flex gap-2">
+            <span className="text-primary/40 mt-[2px] flex-shrink-0">•</span>
             <span>{bullet}</span>
           </li>
         ))}
@@ -190,7 +228,7 @@ const TeamCard = ({ member }: { member: TeamMember }) => {
             <a
               key={i}
               href={social.url}
-              className="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-muted-foreground/50 hover:text-foreground hover:bg-secondary/80 transition-colors"
+              className="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-muted-foreground/50 hover:text-primary hover:bg-primary/10 transition-colors"
             >
               <SocialIcon type={social.type} />
             </a>
@@ -202,11 +240,9 @@ const TeamCard = ({ member }: { member: TeamMember }) => {
 };
 
 const OurTeam = () => {
-  // Chief Officers masonry
   const co1 = chiefOfficers.filter((_, i) => i % 2 === 0);
   const co2 = chiefOfficers.filter((_, i) => i % 2 === 1);
 
-  // Country Directors masonry
   const cd1 = countryDirectors.filter((_, i) => i % 3 === 0);
   const cd2 = countryDirectors.filter((_, i) => i % 3 === 1);
   const cd3 = countryDirectors.filter((_, i) => i % 3 === 2);
@@ -245,7 +281,6 @@ const OurTeam = () => {
             Meet the team
             <ArrowRight className="w-3.5 h-3.5" />
           </a>
-
         </div>
       </section>
 
@@ -253,19 +288,19 @@ const OurTeam = () => {
       <section id="officers" className="py-24 md:py-32">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto mb-20">
-            <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground/40 font-medium mb-2">
+            <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Leadership
             </p>
             <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
               Chief Officers
             </h2>
+            <div className="w-12 h-0.5 bg-primary/40 mt-4" />
           </div>
 
-          {/* Desktop masonry — 2 cols */}
           <div className="hidden md:grid grid-cols-2 gap-5 items-start max-w-3xl mx-auto">
             <div className="flex flex-col gap-5">
-              {co1.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {co1.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 0} />
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-14">
@@ -275,10 +310,9 @@ const OurTeam = () => {
             </div>
           </div>
 
-          {/* Mobile */}
           <div className="md:hidden flex flex-col gap-5">
-            {chiefOfficers.map((m) => (
-              <TeamCard key={m.name} member={m} />
+            {chiefOfficers.map((m, i) => (
+              <TeamCard key={m.name} member={m} accent={i === 0} />
             ))}
           </div>
         </div>
@@ -288,15 +322,15 @@ const OurTeam = () => {
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto mb-20">
-            <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground/40 font-medium mb-2">
+            <p className="text-[10px] uppercase tracking-[0.3em] text-primary/60 font-medium mb-2">
               Global Presence
             </p>
             <h2 className="text-3xl md:text-4xl font-semibold text-foreground tracking-tight">
               Country Directors
             </h2>
+            <div className="w-12 h-0.5 bg-primary/40 mt-4" />
           </div>
 
-          {/* Desktop masonry — 3 cols */}
           <div className="hidden md:grid grid-cols-3 gap-5 items-start max-w-6xl mx-auto">
             <div className="flex flex-col gap-5">
               {cd1.map((m) => (
@@ -304,8 +338,8 @@ const OurTeam = () => {
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-16">
-              {cd2.map((m) => (
-                <TeamCard key={m.name} member={m} />
+              {cd2.map((m, i) => (
+                <TeamCard key={m.name} member={m} accent={i === 0} />
               ))}
             </div>
             <div className="flex flex-col gap-5 mt-8">
@@ -315,7 +349,6 @@ const OurTeam = () => {
             </div>
           </div>
 
-          {/* Mobile */}
           <div className="md:hidden flex flex-col gap-5">
             {countryDirectors.map((m) => (
               <TeamCard key={m.name} member={m} />
