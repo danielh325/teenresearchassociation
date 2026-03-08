@@ -120,32 +120,34 @@ const GlobalReachSection = () => {
             </p>
           </div>
 
-          <div className="relative w-80 h-52 sm:w-[480px] sm:h-64 md:w-[600px] md:h-80 flex-shrink-0">
+          <div className="relative w-80 h-56 sm:w-[500px] sm:h-72 md:w-[620px] md:h-[340px] flex-shrink-0">
             {influenceLogos.map((item, index) => {
               const positions = [
-                "top-[0%] left-[2%]",
-                "top-[0%] left-[22%]",
-                "top-[2%] left-[45%]",
-                "top-[0%] right-[18%]",
-                "top-[3%] right-[0%]",
-                "top-[38%] left-[0%]",
-                "top-[35%] left-[20%]",
-                "top-[40%] left-[42%]",
-                "top-[36%] right-[15%]",
-                "top-[38%] right-[0%]",
-                "bottom-[0%] left-[12%]",
-                "bottom-[2%] left-[38%]",
+                // Row 1 — 4 logos across top, staggered heights
+                "top-[0%] left-[3%]",
+                "top-[6%] left-[24%]",
+                "top-[0%] left-[48%]",
+                "top-[8%] left-[72%]",
+                // Row 2 — 4 logos, offset from row 1
+                "top-[34%] left-[10%]",
+                "top-[38%] left-[35%]",
+                "top-[32%] left-[58%]",
+                "top-[40%] left-[80%]",
+                // Row 3 — 4 logos across bottom
+                "bottom-[2%] left-[0%]",
+                "bottom-[6%] left-[25%]",
+                "bottom-[0%] left-[50%]",
+                "bottom-[4%] left-[74%]",
               ];
               const rotations = [
-                "rotate-[-2deg]", "rotate-[3deg]", "rotate-[-1deg]",
-                "rotate-[2deg]", "rotate-[-3deg]", "rotate-[2deg]",
-                "rotate-[-1deg]", "rotate-[3deg]", "rotate-[-2deg]",
-                "rotate-[1deg]", "rotate-[-3deg]", "rotate-[2deg]",
+                "rotate-[-2deg]", "rotate-[1deg]", "rotate-[-1deg]", "rotate-[2deg]",
+                "rotate-[1deg]", "rotate-[-2deg]", "rotate-[2deg]", "rotate-[-1deg]",
+                "rotate-[-1deg]", "rotate-[2deg]", "rotate-[-2deg]", "rotate-[1deg]",
               ];
               return (
                 <div
                   key={index}
-                  className={`absolute ${positions[index]} ${rotations[index]} w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 flex items-center justify-center hover:scale-125 hover:z-10 transition-all duration-300 cursor-pointer`}
+                  className={`absolute ${positions[index]} ${rotations[index]} w-16 h-16 sm:w-22 sm:h-22 md:w-[100px] md:h-[100px] flex items-center justify-center hover:scale-125 hover:z-10 transition-all duration-300 cursor-pointer`}
                   title={item.name}
                 >
                   <img
