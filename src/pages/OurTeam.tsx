@@ -242,6 +242,11 @@ const OurTeam = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Our Team"
+        description="Meet the passionate team behind Teen Research Association — student leaders, mentors, and country directors from 16+ countries driving teen research forward."
+        path="/our-team"
+      />
       <Navbar />
 
       {/* Hero */}

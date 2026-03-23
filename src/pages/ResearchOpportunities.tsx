@@ -133,6 +133,11 @@ const ResearchOpportunities = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Research Opportunities & Mentorship"
+        description="Explore research mentorship opportunities for high school and middle school students. Connect with professors and researchers from top universities worldwide."
+        path="/research-opportunities"
+      />
       <Navbar />
 
       {/* Hero */}

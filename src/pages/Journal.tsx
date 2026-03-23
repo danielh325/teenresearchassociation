@@ -54,6 +54,11 @@ const Journal = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Research Journal"
+        description="Browse peer-reviewed research papers published by teen researchers across medical sciences, computer science, engineering, and more."
+        path="/journal"
+      />
       <Navbar />
 
       {/* Hero */}
