@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
 import { supabase } from "@/integrations/supabase/client";
 import { Search, FileText, Calendar, Users, Tag, ArrowUpRight, BookOpen, Filter } from "lucide-react";
 import type { Database } from "@/integrations/supabase/types";
@@ -53,6 +54,11 @@ const Journal = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Research Journal"
+        description="Browse peer-reviewed research papers published by teen researchers across medical sciences, computer science, engineering, and more."
+        path="/journal"
+      />
       <Navbar />
 
       {/* Hero */}

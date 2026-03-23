@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CTASection from "@/components/CTASection";
+import SEOHead from "@/components/SEOHead";
 import { ArrowRight, Linkedin, Github, Mail, Instagram } from "lucide-react";
 
 import hanseoImg from "@/assets/team/hanseo-kim.png";
@@ -241,6 +242,11 @@ const OurTeam = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Our Team"
+        description="Meet the passionate team behind Teen Research Association — student leaders, mentors, and country directors from 16+ countries driving teen research forward."
+        path="/our-team"
+      />
       <Navbar />
 
       {/* Hero */}
