@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
 import { supabase } from "@/integrations/supabase/client";
 import { Search, FileText, Calendar, Users, Tag, ArrowUpRight, BookOpen, Filter } from "lucide-react";
 import type { Database } from "@/integrations/supabase/types";

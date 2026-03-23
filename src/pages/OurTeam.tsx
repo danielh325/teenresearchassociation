@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CTASection from "@/components/CTASection";
+import SEOHead from "@/components/SEOHead";
 import { ArrowRight, Linkedin, Github, Mail, Instagram } from "lucide-react";
 
 import hanseoImg from "@/assets/team/hanseo-kim.png";

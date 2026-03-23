@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
 import scheduleImg from "@/assets/conference/schedule.jpg";
@@ -16,6 +17,11 @@ import ProjectSubmissionSection from "@/components/conference/ProjectSubmissionS
 const Conference = () => {
   return (
     <div className="min-h-screen bg-foreground">
+      <SEOHead
+        title="Teen Research Conference 2025"
+        description="Join the best research conference for high school and middle school students. Workshops, talks, and project showcases — June 2025 at ICS Addis Ababa."
+        path="/conference"
+      />
       <Navbar />
 
       {/* Hero */}
