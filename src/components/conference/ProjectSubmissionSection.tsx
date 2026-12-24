@@ -50,7 +50,7 @@ const ProjectSubmissionSection = () => {
 
             <div className="flex flex-col sm:flex-row gap-3 mt-6 sm:mt-8">
               <a
-                href="/"
+                href={`${import.meta.env.BASE_URL}`}
                 className="px-5 sm:px-6 py-2.5 sm:py-3 rounded-full border border-white/15 text-white text-xs sm:text-sm font-medium hover:bg-white/5 transition-colors text-center"
               >
                 Go back to main page

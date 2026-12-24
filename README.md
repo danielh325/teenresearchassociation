@@ -1,6 +1,6 @@
 # Teen Research Association — Website
 
-Source for **[teenresearchassociation.com](https://teenresearchassociation.com)**. The site helps high-school students find research opportunities, publish in a student journal, and attend a research conference.
+Source for **[danielh325.github.io/teenresearchassociation](https://danielh325.github.io/teenresearchassociation)**. The site helps high-school students find research opportunities, publish in a student journal, and attend a research conference.
 
 ## Pages
 | Route | What it does |

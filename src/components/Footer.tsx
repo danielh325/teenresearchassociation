@@ -24,17 +24,17 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-4 sm:mb-5 text-sm sm:text-base">Pages</h4>
             <ul className="space-y-2.5 sm:space-y-3">
               <li>
-                <a href="/research-opportunities" className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
+                <a href={`${import.meta.env.BASE_URL}research-opportunities`} className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
                   Research Opportunities
                 </a>
               </li>
               <li>
-                <a href="/conference" className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
+                <a href={`${import.meta.env.BASE_URL}conference`} className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
                   Teen Research Conference
                 </a>
               </li>
               <li>
-                <a href="/our-team" className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
+                <a href={`${import.meta.env.BASE_URL}our-team`} className="text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm">
                   Our Team
                 </a>
               </li>

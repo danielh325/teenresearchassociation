@@ -7,18 +7,18 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navLinks = [
-    { label: "Research Opportunities", href: "/research-opportunities" },
-    { label: "Teen Research Conference", href: "/conference" },
+    { label: "Research Opportunities", href: `${import.meta.env.BASE_URL}research-opportunities` },
+    { label: "Teen Research Conference", href: `${import.meta.env.BASE_URL}conference` },
     { label: "Scholarships", href: "#programs" },
-    { label: "Our Team", href: "/our-team" },
-    { label: "Journal", href: "/journal" },
+    { label: "Our Team", href: `${import.meta.env.BASE_URL}our-team` },
+    { label: "Journal", href: `${import.meta.env.BASE_URL}journal` },
   ];
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/30 backdrop-blur-md border-b border-white/10">
       <div className="container mx-auto px-4 sm:px-6 py-3 sm:py-4">
         <div className="flex items-center justify-between">
-          <a href="/" className="flex items-center">
+          <a href={`${import.meta.env.BASE_URL}`} className="flex items-center">
             <img src={logoNav} alt="Teen Research Association" className="h-8 sm:h-10 md:h-12" loading="eager" />
           </a>
 

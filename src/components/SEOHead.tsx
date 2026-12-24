@@ -7,9 +7,9 @@ interface SEOHeadProps {
   type?: string;
 }
 
-const SITE_URL = "https://teenresearchassociation.com";
+const SITE_URL = "https://danielh325.github.io/teenresearchassociation";
 const SITE_NAME = "Teen Research Association";
-const OG_IMAGE = "https://teenresearchassociation.com/og-image.png";
+const OG_IMAGE = "https://danielh325.github.io/teenresearchassociation/og-image.png";
 
 const SEOHead = ({ title, description, path, type = "website" }: SEOHeadProps) => {
   const fullUrl = `${SITE_URL}${path}`;
