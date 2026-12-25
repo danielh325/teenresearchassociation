@@ -47,7 +47,7 @@ const Footer = () => {
             <ul className="space-y-3 sm:space-y-3.5">
               <li>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/company/teen-research-association"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-xs sm:text-sm"
